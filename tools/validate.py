@@ -90,8 +90,18 @@ def main():
             print(f"{folder.name}: " + "; ".join(problems))
     if duplicates:
         print("duplicate skill names:", ", ".join(duplicates))
+    missing = []
+    guide = (ROOT / "plugins/consulting-companion/skills/which-skill/SKILL.md").read_text(encoding="utf-8")
+    skill_map = (ROOT / "docs/skill-map.md").read_text(encoding="utf-8")
+    for name in names:
+        if name not in skill_map:
+            missing.append(f"{name} (docs/skill-map.md)")
+        if name != "which-skill" and name not in guide:
+            missing.append(f"{name} (which-skill guide)")
+    if missing:
+        print("skills missing from the maps:", ", ".join(missing))
     print(f"{len(folders) - bad}/{len(folders)} skills pass the format check")
-    return 1 if bad or duplicates or not folders else 0
+    return 1 if bad or duplicates or missing or not folders else 0
 
 
 if __name__ == "__main__":

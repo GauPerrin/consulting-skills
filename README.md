@@ -97,6 +97,27 @@ The repository does not choose anything. It is only where your skills are stored
 
 To change when a skill is picked, edit its `description`.
 
+### Marketplace, plugin, skill: what you see where
+
+```
+marketplace  consulting-skills        the catalogue (your GitHub repository)
+  plugin     consulting-companion     an installable bundle; there are 7
+    skill    run-report               one method Claude can follow; there are 58
+```
+
+Adding the marketplace only adds the **catalogue**. Each **plugin** is then installed separately
+(Claude Code: the **Discover** tab of `/plugin`; Cowork: the plugin list under Customize > Plugins,
+or the marketplace entry in Manage marketplaces). Skills are not listed on their own: you find them
+inside an installed plugin. If you see the marketplace but no plugins, refresh the marketplace
+(Check for updates, or `/plugin marketplace update consulting-skills`), and confirm the account can
+read the private repository. The exact Cowork screens have not been checked by us.
+
+**`consulting-companion`** is the plugin that does not do consulting work: it helps you use the
+others. It has three skills (`which-skill` recommends a skill for your situation, `run-report`
+explains what was used, `review-answer` gets an independent second opinion) and, in Claude Code, a
+hook that prints the Run report line after each answer. Install it first. For a list of every
+skill by situation, see [docs/skill-map.md](docs/skill-map.md).
+
 ### If you do not see the Run card or your latest changes
 
 Connecting GitHub to your Claude account does **not** add the skills. The plugins must be added.
@@ -106,7 +127,7 @@ Connecting GitHub to your Claude account does **not** add the skills. The plugin
 2. **Claude Code:** `claude plugin list` shows what is installed. To update:
    `claude plugin marketplace update consulting-skills`, then
    `claude plugin update consulting-quant@consulting-skills`.
-3. Check the version: consulting plugins should show **0.3.0** (proposal and admin 0.1.0).
+3. Check the version: consulting plugins should show **0.3.0** (companion 0.4.0, proposal and admin 0.1.0).
 4. **Start a new conversation.** Skills are read when it starts.
 5. Call a skill by name. The Run card only follows an answer in which a skill from this
    repository was used, and it is an instruction, so it can occasionally be skipped.
@@ -630,7 +651,7 @@ twice, because wording varies between runs.
 
 | Plugin | Skills |
 |---|---|
-| consulting-companion | run-report, review-answer, and the Run report line |
+| consulting-companion | which-skill, run-report, review-answer, and the Run report line |
 | consulting-proposal-admin | rfp-analysis, proposal-writer, effort-estimate, meeting-minutes, status-report |
 | consulting-framing | problem-framing, audience-brief, research-synthesis, source-validation, executive-summary, scqa-storyline, pyramid-structure, issue-tree, hypothesis-map, mece-check |
 | consulting-strategy | market-sizing, competitor-benchmark, swot-analysis, five-forces, pestel-scan, value-chain, vrio-analysis, growth-strategy, strategic-options, portfolio-matrix |
@@ -640,6 +661,7 @@ twice, because wording varies between runs.
 
 - `python tools/validate.py` checks the format of every skill (needs PyYAML).
 - `python tools/build_zips.py` builds one upload file per plugin.
+- [Skill map: which skill for which situation](docs/skill-map.md)
 - [Writing rules and boundaries between skills](docs/authoring-standard.md)
 - After a change, raise `version` in that plugin's `plugin.json`, then commit and push.
 

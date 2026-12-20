@@ -8,7 +8,7 @@
     {
       "name": "consulting-companion",
       "source": "./plugins/consulting-companion",
-      "description": "Install first: run report (context, skills, subagents) and independent review."
+      "description": "Install first: which skill to use, run report (context, skills, subagents) and independent review."
     },
     {
       "name": "consulting-framing",

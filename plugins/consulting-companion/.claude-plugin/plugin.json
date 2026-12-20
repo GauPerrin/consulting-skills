@@ -1,7 +1,7 @@
 {
   "name": "consulting-companion",
-  "version": "0.3.0",
-  "description": "See what was used (context, skills, subagents) and get an independent review of an answer.",
+  "version": "0.4.0",
+  "description": "Pick the right skill, see what was used (context, skills, subagents) and get an independent review of an answer.",
   "author": {
     "name": "consulting-skills maintainers"
   }
