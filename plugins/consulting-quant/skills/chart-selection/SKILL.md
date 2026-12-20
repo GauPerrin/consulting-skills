@@ -69,6 +69,11 @@ Rejected: [chart type] because [reason]
 Data needed but missing: [list or none]
 ```
 
+Finish with a short **Run card** under a `---` line, marked as not part of the deliverable (skip it
+if the user asks): skill used; files and sources read; helpers (subagents) used and why, or "none";
+the weakest point of this answer; and three numbered improvements the user can pick. Do not state
+token counts or context percentages: they cannot be measured from inside a skill.
+
 ## Quality checks
 
 - [ ] Message written as one sentence before the chart was chosen
@@ -77,6 +82,7 @@ Data needed but missing: [list or none]
 - [ ] No 3D, no dual value axis, no pie above four slices
 - [ ] Highlight element identified
 - [ ] One rejected alternative with a reason
+- [ ] The answer ends with the Run card, outside the deliverable, unless the user asked to skip it.
 
 ## Common failures
 

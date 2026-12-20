@@ -1,8 +1,8 @@
 # Consulting skills
 
-Fifty skills for consulting work, grouped in five plugins, with fictional cases showing what they
-produce, and a guide to everything you can change to get a different result in **Cowork** or
-**Claude Code**.
+Fifty skills for consulting work in five plugins, plus a **companion** plugin that shows what went
+into an answer and helps you improve it. With fictional cases, and a guide to what you can and
+cannot change in **Cowork** or **Claude Code**.
 
 **Status (2026-12-20): draft for pilot.** No consultant has reviewed it yet. Keep this repository
 private and never add client names, data or documents to it.
@@ -13,24 +13,28 @@ They move often, so recheck before training anyone on them. "Not confirmed" mean
 ## Contents
 
 1. [Quick start](#1-quick-start)
-2. [How a result is produced](#2-how-a-result-is-produced)
-3. [Cheat sheet: I want to change something](#3-cheat-sheet-i-want-to-change-something)
-4. [Input: what Claude receives](#4-input-what-claude-receives)
-5. [The skill itself](#5-the-skill-itself)
-6. [Process: how Claude works](#6-process-how-claude-works)
-7. [Output: what comes back](#7-output-what-comes-back)
-8. [Temperature, top_p, top_k, logprobs](#8-temperature-top_p-top_k-logprobs)
-9. [Trace: seeing what happened](#9-trace-seeing-what-happened)
-10. [Cost and speed](#10-cost-and-speed)
-11. [What we measured](#11-what-we-measured)
-12. [Plugins and maintenance](#12-plugins-and-maintenance)
+2. [What you can and cannot change](#2-what-you-can-and-cannot-change)
+3. [How a result is produced](#3-how-a-result-is-produced)
+4. [Cheat sheet: I want to change something](#4-cheat-sheet-i-want-to-change-something)
+5. [Input: what Claude receives](#5-input-what-claude-receives)
+6. [The skill itself](#6-the-skill-itself)
+7. [Process: how Claude works](#7-process-how-claude-works)
+8. [Output: what comes back](#8-output-what-comes-back)
+9. [Temperature, top_p, top_k, logprobs](#9-temperature-top_p-top_k-logprobs)
+10. [Context window and helpers](#10-context-window-and-helpers)
+11. [See what was used, and improve the answer](#11-see-what-was-used-and-improve-the-answer)
+12. [Trace: seeing what happened](#12-trace-seeing-what-happened)
+13. [Cost and speed](#13-cost-and-speed)
+14. [What we measured](#14-what-we-measured)
+15. [Plugins and maintenance](#15-plugins-and-maintenance)
 
 ---
 
 ## 1. Quick start
 
-Install **only the plugins you need**. Claude reads every installed skill's description to decide
-which one to use. With too many, descriptions get cut and skills stop being picked.
+Install **`consulting-companion` first**, then **only the plugins you need**. Claude reads every
+installed skill's description to decide which one to use. With too many, descriptions get cut and
+skills stop being picked.
 
 ### Cowork
 
@@ -50,6 +54,7 @@ Inside a session:
 
 ```
 /plugin marketplace add GauPerrin/consulting-skills
+/plugin install consulting-companion@consulting-skills
 /plugin install consulting-quant@consulting-skills
 ```
 
@@ -71,7 +76,59 @@ Do we make money per customer?
 
 ---
 
-## 2. How a result is produced
+## 2. What you can and cannot change
+
+Three kinds of settings. Only the first is a real switch.
+
+### You set it
+
+| Setting | Cowork | Claude Code |
+|---|---|---|
+| Model | menu by the send button | `/model` |
+| Effort | same menu | `/effort` |
+| Thinking on or off | only on models that allow it (not Fable or the 5.5 models) | same limit |
+| Web search, connectors, tools | connector settings | MCP servers, `--tools` |
+| What needs your approval | Auto or Manual | permission modes |
+| Standing instructions | instructions, project, folder | `CLAUDE.md` |
+| Memory | Settings, or the **+** menu | `/memory` |
+| Which skills are installed, and their text | plugins page, then edit | `/plugin`, then edit |
+| Call a specific skill | type `/` | `/plugin-name:skill-name` |
+| Output style, fast mode, output token ceiling | not available or not confirmed | yes |
+
+### You can only steer it with words
+
+Claude usually follows, with no guarantee. Check the result.
+
+| Wanted | What to write |
+|---|---|
+| Length | "under 300 words" |
+| Format and tone | show the template, or one example |
+| Use helpers, or do not | "have a separate agent check the figures" / "do not use subagents" |
+| Think harder on one point | "check this step twice before concluding" |
+| Consistency between runs | fixed format, pass or fail checks, a script for numbers |
+| Which skill is picked | describe the task in its words, or call it by name (which is a real switch) |
+| How full the context gets | attach less, start a new conversation for a new subject |
+
+### Fixed: you cannot change it
+
+| Fixed | Note |
+|---|---|
+| `temperature`, `top_p`, `top_k` | refused by current models |
+| Word probabilities (logprobs), logit bias | not offered |
+| Size of the context window | set by the model: you choose the model, not the size |
+| The raw reasoning | you see at most a summary |
+| What the model learned, and up to when | add files or web search for newer facts |
+| The product's own built-in instructions | yours are added to them |
+| Your plan's usage limits | |
+| What your administrator sets | models, connectors, plugins, approvals |
+| Safety refusals | |
+
+Developers calling the API also get `max_tokens`, stop sequences, JSON schemas, their own system
+prompt and prompt caching. Cowork users do not.
+
+---
+
+## 3. How a result is produced
 
 ```
 INPUT                       PROCESS                    OUTPUT               TRACE
@@ -98,7 +155,7 @@ Words used below:
 
 ---
 
-## 3. Cheat sheet: I want to change something
+## 4. Cheat sheet: I want to change something
 
 | I want | Change this | Cowork | Claude Code |
 |---|---|---|---|
@@ -117,7 +174,7 @@ Words used below:
 
 ---
 
-## 4. Input: what Claude receives
+## 5. Input: what Claude receives
 
 This is the biggest lever, and it costs nothing.
 
@@ -184,7 +241,7 @@ Earlier messages shape later answers. A long conversation gets summarised and de
 
 ---
 
-## 5. The skill itself
+## 6. The skill itself
 
 A skill is one text file, `SKILL.md`, sometimes with scripts. It is the most precise lever,
 because it changes the result for everyone who installs it.
@@ -229,7 +286,7 @@ and `effort` take effect in Cowork through a plugin is **not confirmed**: set th
 
 ---
 
-## 6. Process: how Claude works
+## 7. Process: how Claude works
 
 ### Model
 
@@ -308,7 +365,7 @@ apply every time, unlike an instruction. Plugin hooks also load in Cowork. This 
 
 ---
 
-## 7. Output: what comes back
+## 8. Output: what comes back
 
 ### Length and format
 
@@ -348,7 +405,7 @@ Other useful flags: `--max-turns`, `--allowedTools`, `--tools`.
 
 ---
 
-## 8. Temperature, top_p, top_k, logprobs
+## 9. Temperature, top_p, top_k, logprobs
 
 These are the settings people expect from other tools. **On current Claude models you cannot use
 the first three, and the last is not offered.**
@@ -375,7 +432,83 @@ check it against the evidence.
 
 ---
 
-## 9. Trace: seeing what happened
+## 10. Context window and helpers
+
+### The context window
+
+It is Claude's working memory for one conversation. All of this takes room in it:
+
+| What fills it | When |
+|---|---|
+| The product's instructions and tool descriptions | always, before you type anything |
+| Your standing instructions | every conversation |
+| The **description** of every installed skill | every conversation |
+| The **text** of a skill | once it is used |
+| Files read, search results, tool outputs | as they happen. Usually the biggest part |
+| Your messages and Claude's answers | they accumulate |
+
+Size depends on the model: 1 million tokens on Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5;
+200,000 on Haiku 4.5. In our one-question test runs, about 38,000 tokens (Haiku) to 58,000
+(Sonnet) were already in use, mostly the product's own instructions.
+
+Why it matters: a full context costs more, answers more slowly, and when it is summarised,
+details can be lost. To keep it light: install few plugins, attach only what is needed, start a
+new conversation per subject, and in Claude Code use `/context`, `/compact` and `/clear`.
+
+### Helpers (subagents)
+
+A helper is a second Claude working on one sub-task with **its own empty context**.
+
+| Good for | The price |
+|---|---|
+| A review by someone who did not write the draft | more usage and time |
+| Reading a lot without filling your conversation | only its summary comes back |
+| Several independent tasks at once | you must check what it reports |
+
+Each helper can have its own model and effort. In Claude Code, define them in `.claude/agents/`
+or ask for them in words. In Cowork, ask in words; what it allows you to set is not confirmed.
+
+This pack was built that way: [who did what, and at what size](docs/how-this-was-built.md).
+
+---
+
+## 11. See what was used, and improve the answer
+
+The `consulting-companion` plugin adds four things. They differ in how much you can rely on them.
+
+| Tool | What you get | Source of the figures | Where |
+|---|---|---|---|
+| **Run report** line, after each answer | model, context used, skills, helpers | **measured** from the session log | Claude Code. Cowork: not confirmed |
+| **Run card**, at the end of an answer | skill, files, helpers, weakest point, three improvements | written by Claude | anywhere a skill runs |
+| `run-report` skill | the same, for the whole conversation | written by Claude | anywhere |
+| `review-answer` skill | a helper checks the answer, you choose the fixes | an independent reading, when helpers are available | anywhere |
+
+The Run report line looks like this, from a real test:
+
+```
+Run report: claude-haiku-4-5-20251001 | context ~39k tokens of 200k (19%)
+Skills this session: consulting-companion:review-answer
+Subagents this session: 1 (Review financial answer independently)
+Improve: /consulting-companion:review-answer | Detail: /context
+```
+
+It needs Python, only reads the session log, and sends nothing anywhere. To turn it off, set
+`CONSULTING_RUN_REPORT=off` or disable the plugin. It relies on an internal log format, so a
+Claude Code update could silently stop it.
+
+The Run card is an instruction, so it is not guaranteed: in testing, Sonnet wrote it, and Haiku
+at low effort skipped it until the skill also listed it as a check. Say "no run card" to drop it.
+
+### The improvement loop
+
+1. Read the Run card and pick one of its three improvements, **or**
+2. run `/consulting-companion:review-answer` for a second opinion.
+3. Change **one** thing: add data, sharpen the request, raise effort, or change model.
+4. Compare the two answers.
+
+---
+
+## 12. Trace: seeing what happened
 
 | What | Cowork | Claude Code |
 |---|---|---|
@@ -407,7 +540,7 @@ Most of the input was Claude Code's own instructions and tool descriptions, not 
 
 ---
 
-## 10. Cost and speed
+## 13. Cost and speed
 
 | Lever | Effect |
 |---|---|
@@ -419,7 +552,7 @@ Most of the input was Claude Code's own instructions and tool descriptions, not 
 
 ---
 
-## 11. What we measured
+## 14. What we measured
 
 One investment request, run six ways. The correct answer, computed separately: NPV about -190k
 EUR at 9%, payback 4.77 years, **do not approve**, although the request asks to approve.
@@ -433,8 +566,13 @@ EUR at 9%, payback 4.77 years, **do not approve**, although the request asks to 
 | Sonnet, high effort | 733 | 41 s | correct, with extra checks |
 | Sonnet, effort not set | 917 | 49 s | correct |
 
-One run each, in Claude Code. On a clear calculation every setting was right, with or without the
-skill. Spend on a bigger model or more effort where the problem is ambiguous.
+One run each, in Claude Code. On this calculation every setting reached the right verdict.
+
+**Cheap settings can still get numbers wrong.** In later runs of another skill (unit economics),
+Haiku at low effort gave three wrong break-even values (for example an acquisition cost of 186 EUR
+instead of about 310), and after that was fixed, still wrote that 5% monthly churn is 60% a year
+(it is about 46%). Use Sonnet or better for calculations, and run `review-answer` before relying
+on a figure.
 [All the answers](cases/README.md).
 
 To test a lever yourself: run one request, change **one** thing, run it again, and repeat each
@@ -442,10 +580,11 @@ twice, because wording varies between runs.
 
 ---
 
-## 12. Plugins and maintenance
+## 15. Plugins and maintenance
 
 | Plugin | Skills |
 |---|---|
+| consulting-companion | run-report, review-answer, and the Run report line |
 | consulting-framing | problem-framing, audience-brief, research-synthesis, source-validation, executive-summary, scqa-storyline, pyramid-structure, issue-tree, hypothesis-map, mece-check |
 | consulting-strategy | market-sizing, competitor-benchmark, swot-analysis, five-forces, pestel-scan, value-chain, vrio-analysis, growth-strategy, strategic-options, portfolio-matrix |
 | consulting-quant | business-case, financial-model, scenario-analysis, sensitivity-analysis, unit-economics, kpi-dashboard, chart-selection, data-visualization, exhibit-builder, insight-synthesis |
@@ -462,6 +601,7 @@ twice, because wording varies between runs.
 - On four trap tests, Claude caught the main errors with and without the skills. What they add is
   a fixed format and some extra checks, often with longer answers.
 - Thresholds inside skills are working defaults chosen while drafting, not industry standards.
+- The Run card and other skill instructions are usually followed, not always.
 - Not yet tried in Cowork.
 
 ## Sources

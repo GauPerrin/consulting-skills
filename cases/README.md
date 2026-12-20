@@ -1,7 +1,7 @@
 # Fictional cases
 
 Maison Lormeau does not exist. Every figure and interview note is invented.
-Run on 2026-12-20 in Claude Code, not in Cowork. One run each.
+Run on 2026-12-20 in Claude Code, not in Cowork. One run each. These results were produced before the Run card and the companion plugin were added.
 
 | Case | Request | Result | Skills used | Look at |
 |---|---|---|---|---|

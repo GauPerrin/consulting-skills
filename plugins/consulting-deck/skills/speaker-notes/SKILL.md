@@ -71,6 +71,11 @@ Private, keep out of the slide notes:
 Evidence tags belong in working tables, notes and backup. Leave them out of any text meant to be
 forwarded to a client or executive, and list the assumptions and unknowns under it instead.
 
+Finish with a short **Run card** under a `---` line, marked as not part of the deliverable (skip it
+if the user asks): skill used; files and sources read; helpers (subagents) used and why, or "none";
+the weakest point of this answer; and three numbered improvements the user can pick. Do not state
+token counts or context percentages: they cannot be measured from inside a skill.
+
 ## Quality checks
 
 - [ ] Word count divided by 130 fits the talk budget, and the sum is shown.
@@ -81,6 +86,7 @@ forwarded to a client or executive, and list the assumptions and unknowns under 
 - [ ] At least one question attacks the core assumption.
 - [ ] No remarks about individuals appear in the notes.
 - [ ] Spoken sentences average 20 words or fewer.
+- [ ] The answer ends with the Run card, outside the deliverable, unless the user asked to skip it.
 
 ## Common failures
 

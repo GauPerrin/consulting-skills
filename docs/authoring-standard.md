@@ -38,6 +38,9 @@ Cut any sentence Claude would follow anyway.
 6. Output follows the user's language (French output uses French typography).
 7. Each skill works alone: no file references to other skills. Naming a neighbouring
    skill in prose is fine ("for the slide itself, use exhibit-builder").
+8. The fifty consulting skills end their answer with a Run card (what was used, the weakest
+   point, three numbered improvements), never inside the deliverable and never with estimated
+   token counts.
 
 ## Format
 

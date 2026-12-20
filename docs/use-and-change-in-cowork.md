@@ -26,6 +26,7 @@ a zip from `dist/`.
 
 | Plugin | For |
 |---|---|
+| consulting-companion (install first) | Run report, independent review. Its measured status line is a Claude Code feature; not confirmed in Cowork |
 | consulting-framing | Problem framing, issue trees, storylines, sources |
 | consulting-strategy | Market size, competitors, strategy frameworks |
 | consulting-quant | Business case, models, sensitivity, charts |

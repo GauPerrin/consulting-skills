@@ -58,6 +58,10 @@ and reconciled to the P and L before they are shown.
 10. Judge against stated benchmarks only: an LTV/CAC near 3x and payback inside 12 to 24
    months are common rules of thumb [assumption], not targets; cite a sector source if
    one is available.
+11. Compute any break-even or target value (the CAC, price or churn that gives LTV / CAC = k);
+    never estimate one. With no expansion or horizon: CAC = LTV / k; price = k x CAC x
+    (churn + d) / GM; churn = GM x price / (k x CAC) - d. Substitute each result back and
+    show that the ratio equals k.
 
 ## Output format
 
@@ -80,6 +84,11 @@ Reading: [does one more customer create value; which lever moves it most]
 Evidence tags belong in working tables, notes and backup. Leave them out of any text meant to be
 forwarded to a client or executive, and list the assumptions and unknowns under it instead.
 
+Finish with a short **Run card** under a `---` line, marked as not part of the deliverable (skip it
+if the user asks): skill used; files and sources read; helpers (subagents) used and why, or "none";
+the weakest point of this answer; and three numbered improvements the user can pick. Do not state
+token counts or context percentages: they cannot be measured from inside a skill.
+
 ## Quality checks
 
 - [ ] LTV built on contribution or gross margin, never on revenue
@@ -90,6 +99,8 @@ forwarded to a client or executive, and list the assumptions and unknowns under 
 - [ ] Both payback figures shown; "never" reported when the script says so
 - [ ] CAC x new customers reconciles to acquisition spend
 - [ ] One LTV and one payback recomputed by hand, matching the script
+- [ ] Each break-even value, substituted back into the formula, gives the stated ratio
+- [ ] The answer ends with the Run card, outside the deliverable, unless the user asked to skip it.
 
 ## Common failures
 

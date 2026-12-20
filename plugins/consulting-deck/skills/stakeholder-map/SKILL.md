@@ -80,6 +80,11 @@ Review on: [date]
 Evidence tags belong in working tables, notes and backup. Leave them out of any text meant to be
 forwarded to a client or executive, and list the assumptions and unknowns under it instead.
 
+Finish with a short **Run card** under a `---` line, marked as not part of the deliverable (skip it
+if the user asks): skill used; files and sources read; helpers (subagents) used and why, or "none";
+the weakest point of this answer; and three numbered improvements the user can pick. Do not state
+token counts or context percentages: they cannot be measured from inside a skill.
+
 ## Quality checks
 
 - [ ] The restriction line is present.
@@ -88,6 +93,7 @@ forwarded to a client or executive, and list the assumptions and unknowns under 
 - [ ] Every sentence could be defended if the person named read it.
 - [ ] At least one person or group who loses something is identified, or absence explained.
 - [ ] Every high-influence person with a stance gap or unknown stance has an engager and date.
+- [ ] The answer ends with the Run card, outside the deliverable, unless the user asked to skip it.
 
 ## Common failures
 

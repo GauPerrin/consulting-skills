@@ -81,6 +81,11 @@ Proof still needed: {branch} - {analysis or data}
 Evidence tags belong in working tables, notes and backup. Leave them out of any text meant to be
 forwarded to a client or executive, and list the assumptions and unknowns under it instead.
 
+Finish with a short **Run card** under a `---` line, marked as not part of the deliverable (skip it
+if the user asks): skill used; files and sources read; helpers (subagents) used and why, or "none";
+the weakest point of this answer; and three numbered improvements the user can pick. Do not state
+token counts or context percentages: they cannot be measured from inside a skill.
+
 ## Quality checks
 
 - [ ] Every node is a sentence with a verb; no label such as "Financials".
@@ -90,6 +95,7 @@ forwarded to a client or executive, and list the assumptions and unknowns under 
 - [ ] "Answer because 1, 2 and 3" reads as a convincing sentence.
 - [ ] Quantities reconcile across levels, with the calculation shown.
 - [ ] Every input point is used, parked or listed as removed with a reason.
+- [ ] The answer ends with the Run card, outside the deliverable, unless the user asked to skip it.
 
 ## Common failures
 

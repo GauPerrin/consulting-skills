@@ -76,6 +76,11 @@ Arithmetic check: [driver] at [low] -> [working] = [value]; break-even plugged b
 Evidence tags belong in working tables, notes and backup. Leave them out of any text meant to be
 forwarded to a client or executive, and list the assumptions and unknowns under it instead.
 
+Finish with a short **Run card** under a `---` line, marked as not part of the deliverable (skip it
+if the user asks): skill used; files and sources read; helpers (subagents) used and why, or "none";
+the weakest point of this answer; and three numbered improvements the user can pick. Do not state
+token counts or context percentages: they cannot be measured from inside a skill.
+
 ## Quality checks
 
 - [ ] Every range has a tag and a reason; uniform ranges are labelled elasticity tests
@@ -86,6 +91,7 @@ forwarded to a client or executive, and list the assumptions and unknowns under 
 - [ ] Break-even plugged back into the model returns the target
 - [ ] Non-monotonic or undefined drivers called out, not drawn as normal bars
 - [ ] Correlated drivers referred to scenario-analysis
+- [ ] The answer ends with the Run card, outside the deliverable, unless the user asked to skip it.
 
 ## Common failures
 

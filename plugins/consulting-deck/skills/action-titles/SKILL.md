@@ -68,6 +68,11 @@ Alternatives (only for flagged pages): [one other wording]
 Evidence tags belong in working tables, notes and backup. Leave them out of any text meant to be
 forwarded to a client or executive, and list the assumptions and unknowns under it instead.
 
+Finish with a short **Run card** under a `---` line, marked as not part of the deliverable (skip it
+if the user asks): skill used; files and sources read; helpers (subagents) used and why, or "none";
+the weakest point of this answer; and three numbered improvements the user can pick. Do not state
+token counts or context percentages: they cannot be measured from inside a skill.
+
 ## Quality checks
 
 - [ ] Every title has a verb and states a claim someone could disagree with (pages flagged
@@ -78,6 +83,7 @@ forwarded to a client or executive, and list the assumptions and unknowns under 
 - [ ] No title joins two claims with "and" or "while" when either could stand alone.
 - [ ] The titles read in sequence reach the stated answer, or each gap is listed.
 - [ ] No two titles say the same thing.
+- [ ] The answer ends with the Run card, outside the deliverable, unless the user asked to skip it.
 
 ## Common failures
 
