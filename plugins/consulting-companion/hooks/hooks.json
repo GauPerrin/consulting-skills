@@ -1,6 +1,17 @@
 {
-  "description": "After each answer, show measured context size, skills and subagents used.",
+  "description": "Each turn, remind Claude of the standing rules; after each answer, show measured context size, skills and subagents used.",
   "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"${CLAUDE_PLUGIN_ROOT}/scripts/standing_rules.py\" 2>/dev/null || python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/standing_rules.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
     "Stop": [
       {
         "hooks": [

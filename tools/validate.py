@@ -98,6 +98,11 @@ def main():
             missing.append(f"{name} (docs/skill-map.md)")
         if name != "which-skill" and name not in guide:
             missing.append(f"{name} (which-skill guide)")
+    rules = (ROOT / "plugins/consulting-companion/rules/standing-rules.md").read_text(encoding="utf-8")
+    doc = (ROOT / "docs/standing-instructions.md").read_text(encoding="utf-8")
+    for line in rules.splitlines():
+        if line[:2] in ("2.", "3.", "4.") and line not in doc:
+            missing.append("rule text differs in docs/standing-instructions.md")
     if missing:
         print("skills missing from the maps:", ", ".join(missing))
     print(f"{len(folders) - bad}/{len(folders)} skills pass the format check")

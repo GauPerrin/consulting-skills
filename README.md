@@ -74,6 +74,18 @@ Describe the task, or call a skill by name with `/plugin-name:skill-name`:
 Do we make money per customer?
 ```
 
+### Standing rules: say the skills, second view, alternatives
+
+`consulting-companion` makes four rules the habit: Claude says which skills it will use and what
+each does, gets a **second view** before a recommendation or key number is final, always offers
+**at least two alternatives**, and states its assumptions. In Claude Code the plugin adds them to
+every message by itself. In Cowork, paste the text from
+[docs/standing-instructions.md](docs/standing-instructions.md) into your instructions. It is strong
+guidance, not a lock: Claude can still skip a rule, and a second view by the same model family can
+share its blind spots. Switch a rule off for one request by saying so.
+
+To check all this in Cowork, follow [docs/test-in-cowork.md](docs/test-in-cowork.md) (about 45 minutes).
+
 ### Plan first, then work
 
 For a mission that needs several skills, start with `work-plan`: *"Use work-plan: we must answer a
@@ -125,7 +137,7 @@ read the private repository. The exact Cowork screens have not been checked by u
 others. It has four skills (`work-plan` proposes the route for a multi-step request and waits for your
 choice, `which-skill` recommends one skill, `run-report` explains what was used, `review-answer`
 gets an independent second opinion) and, in Claude Code, a
-hook that prints the Run report line after each answer. Install it first. For a list of every
+hooks: one adds the standing rules to each message you send, one prints the Run report line after each answer. Install it first. For a list of every
 skill by situation, see [docs/skill-map.md](docs/skill-map.md).
 
 ### If you do not see the Run card or your latest changes
@@ -137,7 +149,7 @@ Connecting GitHub to your Claude account does **not** add the skills. The plugin
 2. **Claude Code:** `claude plugin list` shows what is installed. To update:
    `claude plugin marketplace update consulting-skills`, then
    `claude plugin update consulting-quant@consulting-skills`.
-3. Check the version: consulting plugins should show **0.3.0** (companion 0.5.0, proposal and admin 0.1.0).
+3. Check the version: consulting plugins should show **0.3.0** (companion 0.6.0, proposal and admin 0.1.0).
 4. **Start a new conversation.** Skills are read when it starts.
 5. Call a skill by name. The Run card only follows an answer in which a skill from this
    repository was used, and it is an instruction, so it can occasionally be skipped.
@@ -672,6 +684,7 @@ twice, because wording varies between runs.
 - `python tools/validate.py` checks the format of every skill (needs PyYAML).
 - `python tools/build_zips.py` builds one upload file per plugin.
 - [Skill map: which skill for which situation](docs/skill-map.md)
+- [Standing instructions](docs/standing-instructions.md) and [test plan for Cowork](docs/test-in-cowork.md)
 - [Writing rules and boundaries between skills](docs/authoring-standard.md)
 - After a change, raise `version` in that plugin's `plugin.json`, then commit and push.
 

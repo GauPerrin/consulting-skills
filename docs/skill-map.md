@@ -111,6 +111,8 @@ thumb, not a guarantee.
 
 ## Habits that give the best results
 
+0. **Let the standing rules work.** Claude should name the skills first, get a second view of a recommendation
+   and offer alternatives ([how](standing-instructions.md)). If it does not, say so.
 1. **Say who it is for and what they decide.** Add one line: "for the CFO, who must approve by Friday".
 2. **Give real inputs.** Paste the figures and documents. Skills mark unknowns instead of inventing them.
 3. **One skill per message** for important work. Chaining many in one request dilutes each.

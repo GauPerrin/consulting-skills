@@ -1,0 +1,56 @@
+# Standing instructions: rules Claude follows every time
+
+Four rules make Claude show its route, check itself and offer choices. They live in
+[the rules file](../plugins/consulting-companion/rules/standing-rules.md).
+
+| Rule | What you get |
+|---|---|
+| 1. Say the skills first | Before the work, one line per skill: which skill, what it will do. Two or more skills: `work-plan`, then Claude waits for you. |
+| 2. Second view | Before a recommendation, decision or key number is presented as final, an independent check (`review-answer`, run by a helper where one exists). Claude reports what it found and changed. |
+| 3. Alternatives | At least two alternatives to the recommendation, each with the condition under which it would win. |
+| 4. Assumptions | The assumptions the answer rests on. |
+
+You can switch any of them off for one request: "no second view this time", "skip the plan".
+
+## How the rules reach Claude
+
+| Where | How | Strength |
+|---|---|---|
+| **Claude Code** | The `consulting-companion` plugin adds the rules to every message you send (a `UserPromptSubmit` hook). Nothing to do after installing it. | Strong: the rules are in front of Claude on every turn. |
+| **Cowork** | Paste the text below into your global instructions (Settings) or the instructions of a project. | Medium: Claude reads them at the start. Whether plugin hooks run in Cowork has not been checked, so do not count on it. |
+| **Either** | Put the text in a `CLAUDE.md` file. | Medium. |
+
+To turn the Claude Code hook off: set the environment variable `CONSULTING_STANDING_RULES=off`.
+
+Neither way is a lock. Claude follows these rules in nearly all cases, and the Run card tells you
+what was used, so you can see when a rule was skipped. Say "you skipped the second view" and it will do it.
+
+## The text to paste
+
+```
+Consulting standing rules. They apply when the request is consulting work: analysis, strategy, numbers, decks, proposals, engagement admin. Ignore them for any other request.
+1. Before doing the work, say which skills you will use and what each will do, one line each. If the request needs two or more skills, use work-plan and wait for my reply. If no skill applies, say so.
+2. Before you present a recommendation, a decision or a key number as final, get a second view: an independent check (review-answer, run by a helper if one is available; otherwise a deliberate challenge of your own answer, said to be weaker). Report what it found and what you changed.
+3. Always offer at least two alternatives to your recommendation, each with the condition under which it would be the better choice.
+4. State the assumptions the answer rests on.
+I can switch any of these off for a request by saying so.
+```
+
+## What it costs
+
+- Each turn carries about 150 extra words (the rules). That is small.
+- A second view by a helper adds a second run: more time and more usage. Rule 2 applies only to
+  recommendations, decisions and key numbers, not to every reply. Say "no second view" for drafts.
+- The helper checks the answer; it does not make it true. Verify numbers you will quote.
+
+## What a second view is, and is not
+
+The reviewer sees the request and the answer, not the reasoning that produced it, so it is less
+likely to agree out of habit. It is still the same family of model, so it can share blind spots.
+When no helper is available Claude challenges its own answer, and says it is a weaker check.
+For anything that leaves the building, add your own read or a colleague's.
+
+## Change the rules
+
+Edit [the rules file](../plugins/consulting-companion/rules/standing-rules.md) and the paste block above together
+(the validator checks that they match), raise the plugin version, and commit.
