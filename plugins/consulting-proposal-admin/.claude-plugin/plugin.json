@@ -1,0 +1,8 @@
+{
+  "name": "consulting-proposal-admin",
+  "version": "0.1.0",
+  "description": "Proposals and engagement admin: tender analysis, proposal draft, effort and fees, minutes, status report.",
+  "author": {
+    "name": "consulting-skills maintainers"
+  }
+}

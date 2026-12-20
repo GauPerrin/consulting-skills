@@ -41,6 +41,7 @@ Cut any sentence Claude would follow anyway.
 8. The fifty consulting skills end their answer with a Run card (what was used, the weakest
    point, three numbered improvements), never inside the deliverable and never with estimated
    token counts.
+9. Verbatim quotes are always in italics inside quotation marks; paraphrases never are.
 
 ## Format
 

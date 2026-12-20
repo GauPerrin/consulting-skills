@@ -25,11 +25,12 @@ Ask at most three blocking questions. If the confidentiality promise is unknown,
    - **[paraphrase]** for everything else, with no quotation marks.
    - A translated quote is marked **[verbatim, translated]**.
 4. Cluster observations into themes written as claims ("Approvals stall because two teams both sign off"), not topics ("Governance").
-5. For each theme count distinct people, not mentions, as "x of N", split by group. Never convert to percentages: N is small and not sampled.
+5. For each theme count distinct people, not mentions, as "x of N", split by group. Before writing a count, list the codes that say that exact claim and count them; a remark on a related subject is not support. Never convert to percentages: N is small and not sampled.
 6. Rate evidence (working defaults): **Strong** = 3 or more people from at least 2 groups, mostly volunteered, with first-hand examples; **Moderate** = any other theme from 3 or more people; **Weak signal** = 1 or 2 people. Keep weak signals that would be serious if true, and say how to check them.
 7. Record contradictions with both sides and what data would settle them. Do not average them away.
 8. State who was not interviewed and how that may tilt the picture.
-9. **Re-identification pass.** For every quote and detail ask: could a colleague guess the author from role, vocabulary, a named project, an incident or a date? If yes, generalise, paraphrase or drop it. For a sensitive theme, give only the total, with no group split, when the split would show one person or nearly a whole group. Claims about a named individual's conduct stay out of the synthesis; tell the user separately that such material exists and needs the proper channel, without saying who raised it.
+9. **Re-identification pass.** For every quote and detail ask: could a colleague guess the author from role, vocabulary, a named project, an incident or a date? If yes, generalise, paraphrase or drop it. For a sensitive theme, give only the total, with no group split, when the split would show one person or nearly a whole group. With fewer than 8 interviews, also generalise counts, dates and incidents that point to one site or person.
+10. **Confidences.** Anything said on condition it not be passed on, and claims about a person's conduct, stay out of the shared text completely. The shared text must not even hint that something was withheld. Tell the user in a note placed before the synthesis, headed *For you only*, without saying who raised it, and never propose passing it on without that person's agreement. The Run card does not repeat it.
 
 Any number mentioned by an interviewee is tagged **[assumption]** (one person's estimate, not verified); counts from your coding are **[sourced]** (interview notes); missing values are **[unknown]**.
 
@@ -43,7 +44,7 @@ Top messages: [3 to 5 claims]
 
 Theme: [claim]
   Heard from: x of N (group split, unless step 9 removes it) — Evidence: Strong | Moderate | Weak
-  Illustration: "..." [verbatim] — group   |   ... [paraphrase]
+  Illustration: *"..."* [verbatim] — group   |   ... [paraphrase]
   Dissent: ...
   To verify with: [data or observation]
 
@@ -59,12 +60,17 @@ if the user asks): skill used; files and sources read; helpers (subagents) used 
 the weakest point of this answer; and three numbered improvements the user can pick. Do not state
 token counts or context percentages: they cannot be measured from inside a skill.
 
+Put every verbatim quote in italics, inside quotation marks. Never italicise a paraphrase.
+
 ## Quality checks
 
 - [ ] No name, initials or unique job title appears.
 - [ ] Every group label covers at least 3 interviewees.
 - [ ] Every quotation is marked verbatim or paraphrase, and verbatim text matches the notes.
-- [ ] Every theme has a distinct-person count.
+- [ ] Every verbatim quote is in italics and no paraphrase is.
+- [ ] Every theme has a distinct-person count and an evidence rating.
+- [ ] The shared text does not reveal or hint that anything was said in confidence or left out.
+- [ ] No staffing, date or incident detail points to one site or person.
 - [ ] No percentages of interviewees.
 - [ ] Contradictory views are visible.
 - [ ] Perceptions are worded as perceptions ("respondents report"), not as established facts.

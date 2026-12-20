@@ -50,6 +50,8 @@ Improve (reply with a number):
 Not knowable from here: ...
 ```
 
+Put every verbatim quote in italics, inside quotation marks. Never italicise a paraphrase.
+
 ## Quality checks
 
 - [ ] Every skill, file and helper listed appears in this conversation.

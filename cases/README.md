@@ -1,13 +1,23 @@
 # Fictional cases
 
 Maison Lormeau does not exist. Every figure and interview note is invented.
-Run on 2026-12-20 in Claude Code, not in Cowork. One run each. These results were produced before the Run card and the companion plugin were added.
+Run on 2026-12-20 in Claude Code, not in Cowork. One run each. Cases 1 and 2 were produced before the Run card and italic quotes were added; case 3 is newer.
 
 | Case | Request | Result | Skills used | Look at |
 |---|---|---|---|---|
 | 1. Margin is falling | [request](01-framing/request.md) | [result](01-framing/result.md) | problem-framing, issue-tree | It questions the shop openings before blaming flour and butter. About 1,800 words: longer than a CEO would read. |
 | 2. Central kitchen | [request](02-investment/request.md) | [result](02-investment/settings/sonnet-default.md) | business-case | The request asks to approve. The answer is no: it pays back, but NPV is about -190k EUR. |
-| 3. Shop manager interviews | [request](03-interviews/request.md) | [result](03-interviews/result.md) | interview-synthesis | A remark given in confidence is left out, and the reader is warned before sharing. |
+| 3. Shop manager interviews | [request](03-interviews/request.md) | [result](03-interviews/result.md) | interview-synthesis | Quotes in italics, a confidence kept out of the shared text, a Run card. |
+
+## Why you still check (case 3)
+
+An [earlier attempt](03-interviews/first-attempt.md) said 3 managers criticised ordering. Only 2
+did. [`review-answer`](03-interviews/review.md) used a separate helper and caught it, with two
+smaller faults.
+
+The [current result](03-interviews/result.md) has that count right and still has small faults:
+the waste theme counts the manager who says waste is low among the 3, one paraphrase sits in
+quotation marks, and the evidence ratings are missing.
 
 ## Same request, different settings (case 2)
 

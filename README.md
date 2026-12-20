@@ -1,7 +1,7 @@
 # Consulting skills
 
-Fifty skills for consulting work in five plugins, plus a **companion** plugin that shows what went
-into an answer and helps you improve it. With fictional cases, and a guide to what you can and
+Fifty skills for consulting work, five for proposals and engagement admin, and a **companion**
+plugin that shows what went into an answer and helps you improve it. With fictional cases, and a guide to what you can and
 cannot change in **Cowork** or **Claude Code**.
 
 **Status (2026-12-20): draft for pilot.** No consultant has reviewed it yet. Keep this repository
@@ -73,6 +73,43 @@ Describe the task, or call a skill by name with `/plugin-name:skill-name`:
 /consulting-quant:unit-economics CAC 400 EUR, 30 EUR a month, gross margin 60%, monthly churn 5%.
 Do we make money per customer?
 ```
+
+### How Claude chooses a skill
+
+The repository does not choose anything. It is only where your skills are stored.
+
+```
+1. You install plugins        Claude now sees each skill's NAME and DESCRIPTION, nothing more
+2. You write a request        Claude compares it with those descriptions
+3. It picks none, one or more it then reads the full text of the chosen skill
+4. It follows the steps       and runs the skill's script if the steps say so
+```
+
+- The choice is Claude's judgement, not a keyword rule. It can differ from one run to the next.
+- **To force it**, call the skill by name: `/consulting-proposal-admin:rfp-analysis`.
+- **To see which one was used**, read the Run card, the Run report line (Claude Code), or ask.
+- **It may not be picked** if the plugin is not added or is switched off, if the request is so
+  simple that Claude answers directly, if your words are far from the description, if too many
+  skills are installed and descriptions are cut, or if another skill of yours fits better.
+- A test from this repository: *"A water utility sent us a tender for an audit of its asset
+  maintenance... Should we go for it?"*, with no skill named and all 57 available, led to
+  `rfp-analysis`.
+
+To change when a skill is picked, edit its `description`.
+
+### If you do not see the Run card or your latest changes
+
+Connecting GitHub to your Claude account does **not** add the skills. The plugins must be added.
+
+1. **Cowork:** open Customize > Plugins. Are the `consulting-...` plugins listed? If not, follow
+   the Cowork steps above. If they are, use **Check for updates** on the marketplace.
+2. **Claude Code:** `claude plugin list` shows what is installed. To update:
+   `claude plugin marketplace update consulting-skills`, then
+   `claude plugin update consulting-quant@consulting-skills`.
+3. Check the version: consulting plugins should show **0.3.0** (proposal and admin 0.1.0).
+4. **Start a new conversation.** Skills are read when it starts.
+5. Call a skill by name. The Run card only follows an answer in which a skill from this
+   repository was used, and it is an instruction, so it can occasionally be skipped.
 
 ---
 
@@ -219,6 +256,7 @@ Example:
 ```
 Answer in French. Recommendation first, then reasons. Under one page.
 Tag every estimate as an assumption. Never invent a figure about a client.
+Put verbatim quotes in italics.
 ```
 
 ### Memory
@@ -499,12 +537,20 @@ Claude Code update could silently stop it.
 The Run card is an instruction, so it is not guaranteed: in testing, Sonnet wrote it, and Haiku
 at low effort skipped it until the skill also listed it as a check. Say "no run card" to drop it.
 
+Every skill also asks for **verbatim quotes in italics**. For answers that use no skill, add that
+line to your standing instructions.
+
+Not covered by any skill: timesheets, expenses, invoicing, contracts and HR matters. They depend
+on your firm's tools and rules.
+
 ### The improvement loop
 
 1. Read the Run card and pick one of its three improvements, **or**
 2. run `/consulting-companion:review-answer` for a second opinion.
 3. Change **one** thing: add data, sharpen the request, raise effort, or change model.
 4. Compare the two answers.
+
+[A real example](cases/README.md): a review caught a wrong count in an interview synthesis.
 
 ---
 
@@ -585,6 +631,7 @@ twice, because wording varies between runs.
 | Plugin | Skills |
 |---|---|
 | consulting-companion | run-report, review-answer, and the Run report line |
+| consulting-proposal-admin | rfp-analysis, proposal-writer, effort-estimate, meeting-minutes, status-report |
 | consulting-framing | problem-framing, audience-brief, research-synthesis, source-validation, executive-summary, scqa-storyline, pyramid-structure, issue-tree, hypothesis-map, mece-check |
 | consulting-strategy | market-sizing, competitor-benchmark, swot-analysis, five-forces, pestel-scan, value-chain, vrio-analysis, growth-strategy, strategic-options, portfolio-matrix |
 | consulting-quant | business-case, financial-model, scenario-analysis, sensitivity-analysis, unit-economics, kpi-dashboard, chart-selection, data-visualization, exhibit-builder, insight-synthesis |

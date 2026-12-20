@@ -18,7 +18,7 @@ account.** The first install is a test.
 1. Open Customize > Plugins (desktop app, or claude.ai/customize/plugins).
 2. Add > Add marketplace, then type `your-account/consulting-skills`.
 3. Connect GitHub and give the Claude GitHub App access to this repository only.
-4. Add **only the plugins you need**. All fifty at once crowds the skill list, and skills can
+4. Add **only the plugins you need**. All of them at once crowds the skill list, and skills can
    then stop being picked.
 
 **Option B, upload a file.** Run `python tools/build_zips.py`, then Add > Upload plugin and pick
@@ -32,13 +32,14 @@ a zip from `dist/`.
 | consulting-quant | Business case, models, sensitivity, charts |
 | consulting-deck | Titles, layout, storyline, roadmap, risks, notes |
 | consulting-delivery | Deck check, surveys, interviews, pricing, change, decisions |
+| consulting-proposal-admin | Tender analysis, proposal, effort and fees, minutes, status report |
 
 Test one script skill first (business case, sensitivity analysis or unit economics): the Python
 runs in Claude's sandbox, not on your computer.
 
 ## Change a skill
 
-A skill is one text file, `SKILL.md`. What you edit decides what changes.
+A skill is one text file, `SKILL.md`. To understand how Claude picks one, see the README. What you edit decides what changes.
 
 | Part of the file | Changes | Example edit |
 |---|---|---|

@@ -1,6 +1,6 @@
 {
   "name": "consulting-skills",
-  "description": "Fifty consulting skills in five plugins, plus a companion for run reports and independent review.",
+  "description": "Consulting skills in six plugins, plus a companion for run reports and independent review.",
   "owner": {
     "name": "consulting-skills maintainers"
   },
@@ -34,6 +34,11 @@
       "name": "consulting-delivery",
       "source": "./plugins/consulting-delivery",
       "description": "Quality, customer, operations and decision: deck check, surveys, interviews, pricing, change, RACI, decision memo."
+    },
+    {
+      "name": "consulting-proposal-admin",
+      "source": "./plugins/consulting-proposal-admin",
+      "description": "Proposals and engagement admin: tender analysis, proposal, effort and fees, minutes, status report."
     }
   ]
 }

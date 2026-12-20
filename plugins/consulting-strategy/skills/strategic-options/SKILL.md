@@ -70,6 +70,8 @@ if the user asks): skill used; files and sources read; helpers (subagents) used 
 the weakest point of this answer; and three numbered improvements the user can pick. Do not state
 token counts or context percentages: they cannot be measured from inside a skill.
 
+Put every verbatim quote in italics, inside quotation marks. Never italicise a paraphrase.
+
 ## Quality checks
 
 - [ ] A momentum baseline is included with its consequences.

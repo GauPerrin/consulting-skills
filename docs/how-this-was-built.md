@@ -21,6 +21,7 @@ chosen by difficulty. Token figures are those the tool reported for each helper.
 | Deck | Sonnet | high | 86k | 141 s | Overlapping risk bands, confidentiality gaps |
 | Framing | Opus | medium | 72k | 96 s | A test that would have discarded every supporting reason |
 | Finance and charts | Opus | high | 110k | 248 s | A documented command that failed; made-up results for an impossible rate |
+| Proposal and admin | Sonnet | high | 73k | 154 s | No equal-treatment or conflict rules for tenders; price and margin could leak to the client |
 
 ## What this shows
 

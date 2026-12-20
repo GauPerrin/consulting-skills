@@ -50,6 +50,8 @@ Not verified: ...
 Reply with the numbers to apply, or "all".
 ```
 
+Put every verbatim quote in italics, inside quotation marks. Never italicise a paraphrase.
+
 ## Quality checks
 
 - [ ] The criteria were set before the review.
