@@ -1,0 +1,34 @@
+{
+  "name": "consulting-skills",
+  "description": "Fifty consulting skills in five plugins: framing, strategy, numbers, deck, delivery.",
+  "owner": {
+    "name": "consulting-skills maintainers"
+  },
+  "plugins": [
+    {
+      "name": "consulting-framing",
+      "source": "./plugins/consulting-framing",
+      "description": "Frame a problem and structure the answer: problem framing, issue tree, SCQA, pyramid, MECE, research and sources."
+    },
+    {
+      "name": "consulting-strategy",
+      "source": "./plugins/consulting-strategy",
+      "description": "Strategy frameworks: market sizing, benchmark, SWOT, five forces, value chain, growth, options, portfolio."
+    },
+    {
+      "name": "consulting-quant",
+      "source": "./plugins/consulting-quant",
+      "description": "Numbers and charts: business case, financial model, scenarios, sensitivity, unit economics, KPIs, exhibits."
+    },
+    {
+      "name": "consulting-deck",
+      "source": "./plugins/consulting-deck",
+      "description": "Build the deck and plan delivery: action titles, layout, storyline, roadmap, risks, stakeholders, notes."
+    },
+    {
+      "name": "consulting-delivery",
+      "source": "./plugins/consulting-delivery",
+      "description": "Quality, customer, operations and decision: deck check, surveys, interviews, pricing, change, RACI, decision memo."
+    }
+  ]
+}

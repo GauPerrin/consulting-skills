@@ -1,0 +1,91 @@
+---
+name: slide-copy-editor
+description: >-
+  Edits the body wording on slides: bullets, labels, box text and callouts, made shorter,
+  parallel and precise without changing the meaning. Use when the user says "tighten these
+  bullets", "too wordy", "this sounds like AI", "make this crisper", "proofread my slide
+  text". Not for headlines (use action-titles), moving things around the page (use
+  slide-layout) or checking the logic and numbers of a whole deck (use deck-quality-check).
+---
+
+# Slide copy editor
+
+Good slide text is scannable and specific: each line says one thing, lines in a list are the
+same kind of thing, and every vague word has been replaced by a fact or removed. The
+meaning and the level of certainty of the original survive the cut.
+
+## Inputs
+
+- The text as it stands, with the headline of each page.
+- Reading mode (presented or read alone) and audience, if known.
+- Terms or acronyms that must be kept.
+
+## Steps
+
+1. Read each list and name what its items are (causes, actions, findings, criteria). Items
+   of another kind move elsewhere or get flagged. Parallel grammar cannot fix mixed logic.
+2. Make items parallel: same opening form (actions start with a verb, findings are all
+   sentences or all noun phrases).
+3. Apply limits (adjustable working defaults): 5 bullets per list at most, 2 levels at
+   most, aim for 12 words per bullet and never exceed 20 (about 2 lines). Two items stay
+   two; never pad to three. More than 5 means group them under labels.
+4. Remove, in this order: repetition of the headline; throat-clearing ("it is important to
+   note that"); hollow verbs ("leverage", "enable", "drive", "optimise", "enhance") unless
+   replaced by what actually happens; unquantified intensifiers ("significant", "key",
+   "robust", "seamless").
+5. For each vague claim, substitute a number or a named thing from the source material. If
+   there is none, leave a visible placeholder [unknown: what is needed]. Never invent one.
+6. Keep hedges that carry information ("in two of five sites", "estimate"). Cutting them
+   turns an assumption into a fact.
+7. Define each acronym at first use and keep one term per concept throughout.
+8. Keep numbers unchanged, with their tag: [sourced] (source), [assumption] (reasoning) or
+   [unknown]. Flag totals that do not add up and figures that conflict between boxes.
+9. Keep the user's language. In French: espace insécable before : ; ? ! %, « guillemets »,
+   comma as decimal mark, sentence case in headings, no English title case.
+
+Ask at most three blocking questions, only where two readings change the meaning;
+otherwise choose one and say which.
+
+## Output format
+
+```
+Page [n] - [headline, unchanged]
+
+Revised:
+- [line]
+- [line]
+
+Changes that alter content or need your call:
+- [original] -> [revised or removed]: [reason]
+
+Figures: [value, tag, source or reasoning; kept out of the slide lines]
+Open items: [unknown: ...]
+Words: [before] -> [after]
+```
+
+Do not list pure trimming; list anything that drops information or changes emphasis.
+
+Evidence tags belong in working tables, notes and backup. Leave them out of any text meant to be
+forwarded to a client or executive, and list the assumptions and unknowns under it instead.
+
+## Quality checks
+
+- [ ] Every list contains one kind of item.
+- [ ] Every list is grammatically parallel.
+- [ ] No bullet exceeds 20 words; no list exceeds 5 items; no third level.
+- [ ] No claim is stronger or weaker than in the original unless flagged.
+- [ ] All original figures are present and identical, or their removal is listed.
+- [ ] No number, name or fact appears that was not in the input.
+- [ ] One term per concept; acronyms defined once.
+- [ ] No bullet restates the headline.
+
+## Common failures
+
+- Compression into noun stacks ("supplier performance management process uplift") that are
+  short and unreadable. Add the verb back.
+- Dropping the actor, so "approve budget" does not say who approves.
+- Replacing one filler with another: "leverage" becomes "harness".
+- Triplets by reflex, inventing a third item or merging a fourth.
+- Every bullet shaped "Bold label: explanation that repeats the label".
+- Over-cutting a read-alone page until it only makes sense with the speaker in the room.
+- Silently fixing a number that looks wrong. Flag it; the author decides.
