@@ -34,6 +34,7 @@ To ask for a recommendation, say "which skill should I use for this?" (that is `
 | Needing buy-in | `stakeholder-map` | `decision-memo` |
 | Writing up a meeting | `meeting-minutes` | |
 | Reporting progress | `status-report` | |
+| Starting a mission with several steps | `work-plan` | the skills it proposes |
 | Wanting a second opinion | `review-answer` | |
 | Wondering what Claude used | `run-report` | |
 
@@ -80,7 +81,8 @@ exclusive choices, compared. `portfolio-matrix` where to invest, hold, harvest, 
 `status-report` honest weekly status.
 
 **consulting-companion** (install first)
-`run-report` what was used. `review-answer` independent second opinion. `which-skill` pick the skill.
+`work-plan` proposes the route first and lets you drop steps. `which-skill` picks one skill.
+`run-report` what was used. `review-answer` independent second opinion.
 It also adds the Run report line at the end of each turn in Claude Code.
 
 ## Typical chains
@@ -93,6 +95,19 @@ It also adds the Run report line at the end of each turn in Claude Code.
 - **Each week:** `meeting-minutes`, `status-report`.
 
 You do not have to run a chain in one go. Do one step per message, read it, correct it, then go on.
+
+## Plan first for bigger work
+
+For anything that needs several skills, ask for the plan before the work:
+"Use work-plan: I need X for Y by Z." You get a short statement of work: the steps (skills) in
+order, what each needs and produces, which are core and which optional, where a helper
+(subagent) would help, and what is missing. You reply "go", or the numbers to keep, drop or move.
+Nothing runs until you answer.
+
+To make this the habit, add one line to your standing instructions (Cowork: Settings, global
+instructions; Claude Code: CLAUDE.md): *"When a request needs two or more consulting skills, start
+with work-plan and wait for my reply before doing the work."* Claude then follows it as a rule of
+thumb, not a guarantee.
 
 ## Habits that give the best results
 

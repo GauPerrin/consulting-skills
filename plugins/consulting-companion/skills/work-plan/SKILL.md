@@ -1,0 +1,98 @@
+---
+name: work-plan
+description: >-
+  Proposes a short statement of work before any work starts: skills in order, what each needs and
+  produces, core or optional, where helpers would help, then waits for the user to keep, drop or
+  reorder steps. Use when a request involves two or more steps or deliverables, even if the user does not
+  ask for a plan, and use it before any work: "we got a tender, decide, write and price it", "prepare the whole
+  mission", "set it up", "where do we start", "build the proposal and the deck". Not for a
+  single-skill task: just run that skill.
+---
+
+# Work plan
+
+A consultant does not start a mission by producing slides. They agree the scope first. This skill
+does the same inside the conversation: it shows the route, lets the user cut or change it, and only
+then does any work. Its value is the choice it gives, so the plan stays short enough to read in a
+minute and every step can be refused without breaking the rest.
+
+## Inputs
+
+- The request, and anything the user holds: documents, figures, audience, deadline.
+- Ask at most two questions, and only if the plan would change completely depending on the answer
+  (for example whether the output is a decision or an information pack). Otherwise state the
+  assumption in the plan and move on.
+
+## Steps
+
+1. Restate the objective in one sentence: who decides what, by when. If the final deliverable is
+   unclear, name the most likely one as an assumption.
+2. Choose the skills that serve that deliverable, in the order the work needs them, usually
+   frame, then analyse, then structure, then build, then check. Use only skills that exist
+   in this pack and spell their names exactly. Five to eight steps is the usual size; if more
+   are needed, split into phases and plan the first.
+3. For each step give: the skill, what it produces in one line, what it needs from the user, and
+   a relative effort (small, medium or large). Never give minutes, tokens or costs as numbers: they
+   cannot be known from here.
+4. Mark each step as **core** (the result is weaker or wrong without it) or **optional** (useful
+   if time allows). Optional steps are the natural opt-outs.
+5. Say where a helper (subagent) would earn its place: an independent review of the numbers, or
+   reading many documents in parallel. Say why, and that it adds cost. If none, write "none needed".
+6. List the inputs missing today and what each missing one would force: an assumption, or a stop.
+7. List two or three real choices the user can make (depth, audience, include or skip a step, order),
+   each with the consequence of choosing it.
+8. End with the question: "Reply with: go, or the numbers to keep, drop or move, or your changes."
+   Do not run any step in the same turn.
+9. After the user answers, carry out the confirmed steps one at a time, applying each skill's own
+   method. After each step show the result, state in one line what it changes in the next step, and
+   continue unless the user says stop. If a result changes the plan, say so and propose the update
+   instead of continuing silently.
+10. If the user says "go" with no other change, run the core steps in order and skip the
+    optional ones, saying which were skipped.
+
+## Output format
+
+Write in the user's language; in French, apply French typography.
+
+```
+Work plan: {deliverable} for {audience}, by {date or "date not given"}
+Objective: {one sentence}
+Assumptions: {up to 3}
+
+| # | Step (skill) | Produces | Needs from you | Effort | Core / optional |
+|---|---|---|---|---|---|
+| 1 | {skill} | {one line} | {inputs} | S / M / L | core |
+
+Helpers: {where a subagent helps and why} or none needed
+Missing today: {input} - {what happens without it}
+Your choices:
+- {choice} - {consequence}
+
+Reply with: go, or the numbers to keep, drop or move, or your changes.
+```
+
+Finish with a short **Run card** under a `---` line, marked as not part of the deliverable (skip it
+if the user asks): skill used; files and sources read; helpers (subagents) used and why, or "none";
+the weakest point of this answer; and three numbered improvements the user can pick. Do not state
+token counts or context percentages: they cannot be measured from inside a skill.
+
+Put every verbatim quote in italics, inside quotation marks. Never italicise a paraphrase.
+
+## Quality checks
+
+- [ ] No step was run before the user confirmed the plan.
+- [ ] Every skill named exists in this pack, spelled exactly.
+- [ ] Each step names what it needs and what it produces.
+- [ ] Core and optional steps are marked, so the user can drop some without breaking the rest.
+- [ ] No number of minutes, tokens or currency appears as an estimate.
+- [ ] The plan fits on one screen and ends with the reply instruction.
+- [ ] The answer ends with the Run card, outside the deliverable, unless the user asked to skip it.
+
+## Common failures
+
+- **Planning for one skill.** A single-skill request needs no plan; run the skill.
+- **A plan too long to read.** Twelve steps hide the choice. Plan the first phase.
+- **Doing step 1 in the same turn.** The user then has no real option to opt out.
+- **Everything marked core.** If nothing can be dropped, the plan offers no choice.
+- **False precision.** "3 hours, 40k tokens" cannot be known; say small, medium or large.
+- **Silent drift.** If step 2 shows the question was wrong, stop and replan rather than finishing.

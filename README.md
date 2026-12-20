@@ -74,6 +74,15 @@ Describe the task, or call a skill by name with `/plugin-name:skill-name`:
 Do we make money per customer?
 ```
 
+### Plan first, then work
+
+For a mission that needs several skills, start with `work-plan`: *"Use work-plan: we must answer a
+tender and build the first deck."* It replies with a short statement of work (steps, inputs, core
+or optional, where helpers would help) and **stops**. You answer "go", or keep, drop or move steps.
+To make it a habit, put in your standing instructions: *"When a request needs two or more consulting
+skills, start with work-plan and wait for my reply."* That is guidance Claude usually follows, not a
+switch it cannot ignore.
+
 ### How Claude chooses a skill
 
 The repository does not choose anything. It is only where your skills are stored.
@@ -113,8 +122,9 @@ inside an installed plugin. If you see the marketplace but no plugins, refresh t
 read the private repository. The exact Cowork screens have not been checked by us.
 
 **`consulting-companion`** is the plugin that does not do consulting work: it helps you use the
-others. It has three skills (`which-skill` recommends a skill for your situation, `run-report`
-explains what was used, `review-answer` gets an independent second opinion) and, in Claude Code, a
+others. It has four skills (`work-plan` proposes the route for a multi-step request and waits for your
+choice, `which-skill` recommends one skill, `run-report` explains what was used, `review-answer`
+gets an independent second opinion) and, in Claude Code, a
 hook that prints the Run report line after each answer. Install it first. For a list of every
 skill by situation, see [docs/skill-map.md](docs/skill-map.md).
 
@@ -127,7 +137,7 @@ Connecting GitHub to your Claude account does **not** add the skills. The plugin
 2. **Claude Code:** `claude plugin list` shows what is installed. To update:
    `claude plugin marketplace update consulting-skills`, then
    `claude plugin update consulting-quant@consulting-skills`.
-3. Check the version: consulting plugins should show **0.3.0** (companion 0.4.0, proposal and admin 0.1.0).
+3. Check the version: consulting plugins should show **0.3.0** (companion 0.5.0, proposal and admin 0.1.0).
 4. **Start a new conversation.** Skills are read when it starts.
 5. Call a skill by name. The Run card only follows an answer in which a skill from this
    repository was used, and it is an instruction, so it can occasionally be skipped.
@@ -651,7 +661,7 @@ twice, because wording varies between runs.
 
 | Plugin | Skills |
 |---|---|
-| consulting-companion | which-skill, run-report, review-answer, and the Run report line |
+| consulting-companion | work-plan, which-skill, run-report, review-answer, and the Run report line |
 | consulting-proposal-admin | rfp-analysis, proposal-writer, effort-estimate, meeting-minutes, status-report |
 | consulting-framing | problem-framing, audience-brief, research-synthesis, source-validation, executive-summary, scqa-storyline, pyramid-structure, issue-tree, hypothesis-map, mece-check |
 | consulting-strategy | market-sizing, competitor-benchmark, swot-analysis, five-forces, pestel-scan, value-chain, vrio-analysis, growth-strategy, strategic-options, portfolio-matrix |

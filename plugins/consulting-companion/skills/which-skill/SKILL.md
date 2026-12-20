@@ -59,8 +59,10 @@ Proposal and admin: rfp-analysis (tender), proposal-writer, effort-estimate (day
 meeting-minutes, status-report.
 
 About an answer already given: review-answer (second opinion), run-report (what was used).
+A request that needs several skills: work-plan (proposes the route and waits for the user's choice).
 
-Common confusions: slide-layout shapes one page, recommendation-deck shapes the whole deck;
+Common confusions: which-skill points to one skill to run now, work-plan lays out the whole route
+for several skills and waits for approval; slide-layout shapes one page, recommendation-deck shapes the whole deck;
 deck-quality-check reviews a finished deck, review-answer reviews any answer; business-case decides
 an investment, unit-economics tests per-customer margin; issue-tree breaks a question down,
 hypothesis-map proposes answers to test; insight-synthesis turns findings into messages, executive-summary
