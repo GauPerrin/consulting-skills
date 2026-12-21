@@ -41,7 +41,8 @@ skills stop being picked.
 1. Open **Customize > Plugins** (desktop app, or claude.ai/customize/plugins).
 2. **Add > Add marketplace**, then type `GauPerrin/consulting-skills`.
 3. Connect GitHub and give the Claude GitHub App access to this repository only.
-4. Add the plugins you want. Use **Check for updates** after the repository changes.
+4. Open **Discover**, select each plugin you want and click **Install**. Use **Check for updates**
+   after the repository changes. Full steps: [Cowork guide](docs/use-and-change-in-cowork.md).
 
 No GitHub access? Run `python tools/build_zips.py` and use **Add > Upload plugin** with a file
 from `dist/`. You need a paid plan with code execution on. On a company account, an owner may

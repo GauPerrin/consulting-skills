@@ -14,8 +14,8 @@ Use only the fictional cases in this repository. Never paste client material int
 
 ## Tests
 
-**1. Install.** Customize > Plugins: the marketplace `consulting-skills` and the plugins you added are
-listed; `consulting-companion` shows version 0.6.0. *Fail means:* the account cannot read the private
+**1. Install.** Follow the [Cowork guide](use-and-change-in-cowork.md), sections 1 and 2. Customize > Plugins: the
+plugins you installed from **Discover** are listed; `consulting-companion` shows version 0.6.0. *Fail means:* the account cannot read the private
 repository, or the marketplace was not refreshed (Check for updates). Stop here until it passes.
 
 **2. Forced skill, with numbers.** Send:
@@ -63,8 +63,8 @@ does the job.
 
 **10. Run card and report.** In tests 2, 5 and 7 the answer should end with a Run card under a line:
 skill used, what was read, helpers, weakest point, three numbered improvements. Reply "2" and check
-it applies that improvement. *Note:* the `Run report:` line with context size is Claude Code only. Do
-not expect it in Cowork.
+it applies that improvement. *Also note* whether a `Run report:` line with context size appears. It
+comes from a hook, built for Claude Code; we do not know whether it shows in Cowork.
 
 **11. Update.** Ask the maintainer to push a change, use **Check for updates**, start a new
 conversation and check the version number changed.
@@ -91,7 +91,7 @@ conversation and check the version number changed.
 |---|---|---|
 | Skills not listed or not found | Plugin not added, or added in another account | Add it in the account you use; Check for updates |
 | Right answer, no skill named | Request too simple for a skill, or description far from your words | Name the skill with `/plugin:skill`, or edit its description |
-| Rules 1 to 3 never appear | Hooks do not run in Cowork | Use the pasted standing instructions (test 9) |
+| Rules 1 to 3 never appear | The hook did not run (cloud session, ordinary chat, or no Python) | Use the pasted standing instructions (test 9) |
 | Rules appear only sometimes | Claude judged the request not to be consulting work | Add "consulting work" to your request, or call a skill |
 | No Run card | It is an instruction and was skipped | Ask "add the Run card", or add it to your standing instructions |
 | Wrong figures | Model or effort too low | Pick a stronger model or raise effort, then ask for `review-answer` |

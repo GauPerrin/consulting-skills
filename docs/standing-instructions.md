@@ -17,12 +17,12 @@ You can switch any of them off for one request: "no second view this time", "ski
 | Where | How | Strength |
 |---|---|---|
 | **Claude Code** | The `consulting-companion` plugin adds the rules to every message you send (a `UserPromptSubmit` hook). Nothing to do after installing it. | Strong: the rules are in front of Claude on every turn. |
-| **Cowork** | Paste the text below into your global instructions (Settings) or the instructions of a project. | Medium: Claude reads them at the start. Whether plugin hooks run in Cowork has not been checked, so do not count on it. |
+| **Cowork** | Paste the text below into your global instructions (Settings) or the instructions of a project. | Medium: Claude reads them at the start. Anthropic says plugin hooks also run in Cowork sessions on your computer, not in ordinary chat; untested by us. |
 | **Either** | Put the text in a `CLAUDE.md` file. | Medium. |
 
 To turn the Claude Code hook off: set the environment variable `CONSULTING_STANDING_RULES=off`.
 
-Neither way is a lock. Claude follows these rules in nearly all cases, and the Run card tells you
+Neither way is a lock. Claude usually follows these rules, and the Run card tells you
 what was used, so you can see when a rule was skipped. Say "you skipped the second view" and it will do it.
 
 ## The text to paste
