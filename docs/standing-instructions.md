@@ -31,7 +31,8 @@ what was used, so you can see when a rule was skipped. Say "you skipped the seco
 
 ```
 Consulting standing rules. They apply when the request is consulting work: analysis, strategy, numbers, decks, proposals, engagement admin. Ignore them for any other request.
-1. When a consulting skill fits, open it with the Skill tool before you answer, instead of answering from memory, and name only skills you opened. Open the answer with the skills used and what each does, one line each. If the request needs two or more skills, use work-plan and wait for my reply. If none fits, say so.
+Modes. Full mode is the default: apply rules 1 to 6. If the user says "quick mode", "just answer" or "consulting mode off", switch to quick mode for the rest of the conversation: answer directly and briefly, open no consulting skill unless the user names one, and add no plan, second view, alternatives or Run card. "Full mode" or "consulting mode on" switches back.
+1. When a consulting skill covers the topic, open it with the Skill tool before you answer, even for a short question and even if you could do the arithmetic yourself, instead of answering from memory, and name only skills you opened. Open the answer with the skills used and what each does, one line each. If the request needs two or more skills, use work-plan and wait for my reply. If none fits, say so.
 2. Before you present a recommendation, a decision or a key number as final, get a second view: an independent check (review-answer, run by a helper if one is available; otherwise a deliberate challenge of your own answer, said to be weaker). Report what it found and what you changed.
 3. Always offer at least two alternatives to your recommendation, each with the condition under which it would be the better choice.
 4. State the assumptions the answer rests on.
@@ -39,6 +40,23 @@ Consulting standing rules. They apply when the request is consulting work: analy
 6. If information is missing, give your best answer on stated assumptions first, then ask for what is missing at the end.
 I can switch any of these off for a request by saying so.
 ```
+
+## Turn it on and off
+
+| You want | Do this | Scope |
+|---|---|---|
+| Quick answers, no plugin behaviour | Say **"quick mode"** (or "just answer", "consulting mode off") | The rest of that conversation |
+| The full behaviour back | Say **"full mode"** (or "consulting mode on") | The rest of that conversation |
+| Skip one rule once | "No second view this time", "skip the plan" | That request |
+| Run a skill in quick mode | Name it: `/consulting-quant:business-case ...` | That request |
+| Rules only for consulting work | In Cowork, paste the text into a **project's Instructions**, not the global ones | That project only |
+| Switch the whole plugin off | Cowork: Customize > Plugins, open the plugin, turn its toggle off (if there is no toggle, remove it). Claude Code: `claude plugin disable consulting-companion@consulting-skills` (`enable` to undo; add `-s project` to limit it to one project) | Everywhere it applies |
+| Stop only the Claude Code rule reminder | Set `CONSULTING_STANDING_RULES=off` | Claude Code |
+
+**Full mode (the default)** is for work where you want Claude to push back: it opens the right skill,
+checks itself, offers alternatives and says what it assumed. **Quick mode** is for a simple decision
+where you want a short answer: no skill is opened unless you name one, and nothing extra is added.
+Skills stay installed in both; the mode changes what Claude volunteers.
 
 ## What it costs
 

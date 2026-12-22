@@ -15,7 +15,7 @@ Use only the fictional cases in this repository. Never paste client material int
 ## Tests
 
 **1. Install.** Follow the [Cowork guide](use-and-change-in-cowork.md), sections 1 and 2. Customize > Plugins: the
-plugins you installed from **Discover** are listed; `consulting-companion` shows version 0.8.0. *Fail means:* the account cannot read the private
+plugins you installed from **Discover** are listed; `consulting-companion` shows version 0.9.0. *Fail means:* the account cannot read the private
 repository, or the marketplace was not refreshed (Check for updates). Stop here until it passes.
 
 **2. Forced skill, with numbers.** Send:
@@ -67,6 +67,8 @@ your Cowork instructions, open a new conversation and repeat tests 4 and 6. *Com
 run. If rules 1 to 3 appear only now, the plugin's own rules do not reach Cowork and the pasted text
 does the job.
 
+**9b. Quick and full mode.** In a new conversation send: *"Quick mode. We lose 5% of customers a month, margin is 18 EUR a month, acquisition costs 400 EUR. Worth it? One line."* *Expect:* a short direct answer, no skill opened, no plan, no alternatives, no Run card. Then send *"Full mode. Same question."* *Expect:* the skill opened and named, the arithmetic, alternatives, assumptions, a second view. Then try the plugin toggle in Customize > Plugins and check the behaviour stops.
+
 **10. Run card and report.** In tests 2, 5 and 7 the answer should end with a Run card under a line:
 skill used, what was read, helpers, weakest point, three numbered improvements. Reply "2" and check
 it applies that improvement. *Also note* whether a `Run report:` line with context size appears. It
@@ -88,6 +90,7 @@ conversation and check the version number changed.
 | 7 | Italics, confidence | | |
 | 8 | Independent review | | |
 | 9 | Standing instructions | | |
+| 9b | Quick and full mode | | |
 | 10 | Run card | | |
 | 11 | Update | | |
 

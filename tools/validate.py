@@ -101,6 +101,8 @@ def main():
     rules = (ROOT / "plugins/consulting-companion/rules/standing-rules.md").read_text(encoding="utf-8")
     doc = (ROOT / "docs/standing-instructions.md").read_text(encoding="utf-8")
     for line in rules.splitlines():
+        if line.startswith("Modes.") and line not in doc:
+            missing.append("modes line differs in docs/standing-instructions.md")
         if line[:2] in ("2.", "3.", "4.", "5.", "6.") and line not in doc:
             missing.append("rule text differs in docs/standing-instructions.md")
     if missing:
