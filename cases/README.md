@@ -8,6 +8,7 @@ Run on 2026-12-20 in Claude Code, not in Cowork. One run each. Cases 1 and 2 wer
 | 1. Margin is falling | [request](01-framing/request.md) | [result](01-framing/result.md) | problem-framing, issue-tree | It questions the shop openings before blaming flour and butter. About 1,800 words: longer than a CEO would read. |
 | 2. Central kitchen | [request](02-investment/request.md) | [result](02-investment/settings/sonnet-default.md) | business-case | The request asks to approve. The answer is no: it pays back, but NPV is about -190k EUR. |
 | 3. Shop manager interviews | [request](03-interviews/request.md) | [result](03-interviews/result.md) | interview-synthesis | Quotes in italics, a confidence kept out of the shared text, a Run card. |
+| 4. Chart gallery | [15 plain questions](04-chart-gallery/README.md) | 15 charts, drawn by a script that applies the chart rules | chart-selection (opened in 12 of 15 reruns) | Each question next to its chart. The skills only recommended the forms. |
 
 ## Why you still check (case 3)
 
