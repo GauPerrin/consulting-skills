@@ -37,7 +37,7 @@ def read_log(path):
 
 
 def summarise(path):
-    context, model, skills, helpers, seen = 0, "", [], [], set()
+    context, model, skills, helpers, seen, turns = 0, "", [], [], set(), 0
     for entry in read_log(path):
         if entry.get("isSidechain"):
             continue
@@ -47,6 +47,7 @@ def summarise(path):
         content = message.get("content")
         if entry.get("type") == "user" and isinstance(content, str):
             skills += COMMAND.findall(content)
+            turns += 1
         if entry.get("type") != "assistant":
             continue
         usage = message.get("usage") or {}
@@ -69,11 +70,11 @@ def summarise(path):
                 if data.get("model"):
                     label += f" [{data['model']}]"
                 helpers.append(label)
-    return context, model, list(dict.fromkeys(skills)), helpers
+    return context, model, list(dict.fromkeys(skills)), helpers, turns
 
 
 def report(path):
-    context, model, skills, helpers = summarise(path)
+    context, model, skills, helpers, turns = summarise(path)
     if not context:
         return ""
     window = next((size for prefix, size in WINDOWS if model.startswith(prefix)), 0)
@@ -84,6 +85,8 @@ def report(path):
              f"Skills this session: {', '.join(skills) or 'none'}",
              f"Subagents this session: {len(helpers)}" + (f" ({'; '.join(helpers[-5:])})" if helpers else ""),
              "Improve: /consulting-companion:review-answer | Detail: /context"]
+    if turns >= 4 and turns % 4 == 0:
+        lines.append('Rules slipping? Say "full mode" to bring the plan, alternatives and second view back.')
     if window and context / window > 0.6:
         lines.append("Context is filling up: consider /compact, or /clear for a new subject.")
     return "\n".join(lines)
