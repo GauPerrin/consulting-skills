@@ -699,6 +699,10 @@ twice, because wording varies between runs.
 
 ## Sources
 
+- Chart variants in `chart-selection` and `data-visualization` (lollipop, bullet, butterfly, funnel, unit bar,
+  grouped-bar limit) draw on S. Temple, "15 Bar Charts Most Data Analysts Don't Know How to Build", Medium, 27 Nov 2026.
+  The wording is ours; the article's examples and prompts are not copied.
+
 [Cowork model and effort settings](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings) ·
 [Cowork plugins](https://claude.com/docs/plugins/overview) ·
 [Cowork scheduled tasks](https://claude.com/docs/cowork/scheduled-tasks) ·

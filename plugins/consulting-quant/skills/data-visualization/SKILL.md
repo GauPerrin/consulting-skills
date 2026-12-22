@@ -27,7 +27,8 @@ labelled "Illustrative" on the chart itself.
 ## Steps
 
 1. Scale. Bars, columns and areas start at zero, always: length encodes value. Lines may start
-   elsewhere if the axis is labelled and the variation is the point. Log scales are
+   elsewhere if the axis is labelled and the variation is the point. Dot and lollipop charts may use the full natural
+   scale (1-10, 0-100%) instead of zero, never a squeezed one; say so on the chart. Log scales are
    labelled "log scale". Small multiples share one scale unless each panel says otherwise.
 2. Units and formats. Put the unit once, in the subtitle or axis title ("EUR m, 2021-25").
    Use one number of decimals per chart; round displayed values only, never the data used
@@ -38,6 +39,7 @@ labelled "Illustrative" on the chart itself.
 4. Colour. One highlight colour for the element the message is about, neutral grey for
    the rest. Use colour for meaning only (actual vs plan, us vs competitors), consistently
    across charts. Marks need at least 3:1 contrast with the background, text 4.5:1;
+   at most six colours; use a colour-blind-safe pair (blue and orange) for up and down;
    never use red-green as the only distinction; add a pattern, label or position cue.
 5. Annotation. Mark the fact the message relies on (a CAGR arrow, a target line, an
    event) directly on the chart; compute any annotated figure from the data.
@@ -45,7 +47,10 @@ labelled "Illustrative" on the chart itself.
    values, and assert before plotting: segment sums equal stated totals; waterfall start
    plus deltas equals end; no missing or duplicated periods. Make a failed assertion stop
    the script, not draw a wrong chart. Keep styling in one place.
-7. Verify after rendering: read back every labelled number from the chart or the code's
+7. When the user will ask another AI tool to draw the chart, write the request in three parts:
+   the tool or library, the question with the takeaway as title, and the house style (these
+   steps). Anything left out is filled with the tool's defaults, usually a rainbow.
+8. Verify after rendering: read back every labelled number from the chart or the code's
    label list and compare it with the source table, line by line; recompute any CAGR or
    share shown: CAGR = (end / start)^(1 / years) - 1, with years = number of yearly data
    points minus one; no CAGR if start or end is zero or negative. Report this check.

@@ -31,25 +31,38 @@ data does not support the message, say so rather than choosing a chart that hide
    | Comparison | Default | Use instead when |
    |---|---|---|
    | Ranking of categories | Horizontal bar, sorted | Few items: column |
+   | Ranking, 20+ categories with close values | Lollipop (dot and thin line), sorted | Axis = full natural scale (1-10), not 6.1-7.4: a squeezed axis inflates small gaps |
+   | Subgroups inside categories | Grouped bar, 2-4 subgroups | More than 4: small multiples |
+   | Two groups head to head | Butterfly, one shared scale | Sorted by swing: tornado |
+   | Value against a target, with context | Bullet chart: bar, target tick, quiet bands | Replaces a gauge or donut |
+   | Stages that are subsets of each other | Funnel | Not nested: it is a sorted bar |
+   | Range per period (open, high, low, close) | Candlestick | Non-finance reader: min-max band |
+   | Counting, for a non-technical reader | Unit bar, one square = a fixed amount | Write the exact value at the row end |
    | Change over time | Line (many periods) | 2-7 periods: column |
    | Composition, one point | Stacked 100% bar | 2-4 parts: pie acceptable |
    | Composition over time | Stacked column | Many periods: stacked area |
    | Contribution, start to end | Waterfall | Many small items: group them |
    | Two-level share (segments x sub) | Marimekko | Only if widths sum to a real total |
-   | Distribution | Histogram or box plot | Few points: dot plot |
+   | Distribution | Histogram (bins in order, no gaps) or box plot | Few points: dot plot |
    | Correlation | Scatter | Third measure: bubble size, sparingly |
    | Deviation from target | Diverging bar | Over time: line with target line |
 
 3. Reject forms with known traps: 3D (distorts length), dual value axes (any correlation
    can be manufactured by rescaling; use two panels or index both series to 100), pie with
-   more than four slices, radar charts for executive audiences, maps when location is not
-   the point.
+   more than four slices, radar charts for executive audiences, radial bars for any decision (outer rings look
+   bigger), maps when location is not the point. A 3D extruded map only when place and size
+   both matter, with a tooltip and a flat sorted bar as backup.
 4. Check the data fits the form and show the arithmetic:
    - waterfall: start + sum of deltas = end, to the unit;
    - 100% stacked or pie: parts sum to 100% (or to the whole) per bar;
    - stacked column: segment totals equal the stated totals;
    - line over time: periods evenly spaced, or the axis must be a true date scale;
-   - ranking: one value per category, same unit and period.
+   - ranking: one value per category, same unit and period;
+   - funnel: every stage is a subset of the one before, else use a sorted bar;
+   - stacked bar: only the first segment and the total share a baseline, so put the segment the
+     message is about first; a 100% bar answers "who owns it", a volume bar "how big";
+   - waterfall: group past about 8 steps; butterfly: both wings on one scale, about 12 rows at most;
+   - histogram: bin width changes the story, so test a second width before trusting a bump.
    If a check fails, fix the data or say which number is wrong; do not proceed.
 5. Decide what to highlight (the bar, segment or period the message is about) and what
    to put in grey.
@@ -62,7 +75,8 @@ CHART CHOICE
 Message: [one sentence]
 Comparison type: [ranking | time | composition | contribution | distribution | ...]
 Recommended chart: [type], [orientation], sorted by [..]
-Encodings: x = [..], y = [..], colour = [highlight vs grey], labels = [direct, unit]
+Encodings: x = [..] with its axis range (zero for bars; the full natural scale for dots, e.g. 1-10, never
+  the data's own min-max), y = [..], colour = [highlight vs grey], labels = [direct, unit]
 Highlight: [element that carries the message]
 Data fit check: [check] -> [arithmetic] -> [pass | fail: which number]
 Rejected: [chart type] because [reason]
@@ -95,3 +109,4 @@ Put every verbatim quote in italics, inside quotation marks. Never italicise a p
   missing "other" bar.
 - Dual axes that make two unrelated series look correlated.
 - A clustered column with twelve series when the message concerns one of them.
+- A funnel whose stages are not nested, or a butterfly whose two sides use different scales.
