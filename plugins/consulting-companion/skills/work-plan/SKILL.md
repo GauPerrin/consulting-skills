@@ -31,9 +31,13 @@ minute and every step can be refused without breaking the rest.
    frame, then analyse, then structure, then build, then check. Use only skills that exist
    in this pack and spell their names exactly. Five to eight steps is the usual size; if more
    are needed, split into phases and plan the first.
-3. For each step give: the skill, what it produces in one line, what it needs from the user, and
-   a relative effort (small, medium or large). Never give minutes, tokens or costs as numbers: they
-   cannot be known from here.
+3. For each step give: the skill; what it will do, in two or three plain sentences taken from that
+   skill's own description and steps, not invented; what it produces; what it needs from the user;
+   and a relative effort (small, medium or large). Never give minutes, tokens or costs as numbers:
+   they cannot be known from here.
+3b. For each step name the closest alternative skill and when to prefer it. The "Not for ... (use X)"
+   in a skill's description points to it. Say what the user would lose by switching. If no other
+   skill fits, write "none: no other skill fits".
 4. Mark each step as **core** (the result is weaker or wrong without it) or **optional** (useful
    if time allows). Optional steps are the natural opt-outs.
 5. Say where a helper (subagent) would earn its place: an independent review of the numbers, or
@@ -59,9 +63,12 @@ Work plan: {deliverable} for {audience}, by {date or "date not given"}
 Objective: {one sentence}
 Assumptions: {up to 3}
 
-| # | Step (skill) | Produces | Needs from you | Effort | Core / optional |
-|---|---|---|---|---|---|
-| 1 | {skill} | {one line} | {inputs} | S / M / L | core |
+Step 1 - {skill} - {core or optional} - effort {S, M or L}
+  What it will do: {two or three sentences}
+  Produces: {one line}
+  Needs from you: {inputs}
+  Alternative: {other skill} - prefer it if {condition}; you would lose {what}
+Step 2 - ...
 
 Helpers: {where a subagent helps and why} or none needed
 Missing today: {input} - {what happens without it}
@@ -82,10 +89,10 @@ Put every verbatim quote in italics, inside quotation marks. Never italicise a p
 
 - [ ] No step was run before the user confirmed the plan.
 - [ ] Every skill named exists in this pack, spelled exactly.
-- [ ] Each step names what it needs and what it produces.
+- [ ] Each step says what it will do, what it needs, what it produces, and names an alternative or "none".
 - [ ] Core and optional steps are marked, so the user can drop some without breaking the rest.
 - [ ] No number of minutes, tokens or currency appears as an estimate.
-- [ ] The plan fits on one screen and ends with the reply instruction.
+- [ ] The plan can be read in two minutes and ends with the reply instruction.
 - [ ] The answer ends with the Run card, outside the deliverable, unless the user asked to skip it.
 
 ## Common failures

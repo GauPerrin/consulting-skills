@@ -60,7 +60,9 @@ if the user asks): skill used; files and sources read; helpers (subagents) used 
 the weakest point of this answer; and three numbered improvements the user can pick. Do not state
 token counts or context percentages: they cannot be measured from inside a skill.
 
-Put every verbatim quote in italics, inside quotation marks. Never italicise a paraphrase.
+Put every verbatim quote in italics, inside quotation marks. Never italicise a paraphrase. In notes, only words inside quotation marks are
+verbatim; a remark the note-taker wrote without quotation marks is a paraphrase, so it is neither italic nor
+quoted. Never write the labels [verbatim] or [paraphrase] in text meant for the client.
 
 ## Quality checks
 

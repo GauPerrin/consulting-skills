@@ -1,14 +1,15 @@
 # Standing instructions: rules Claude follows every time
 
-Four rules make Claude show its route, check itself and offer choices. They live in
+Five rules make Claude show its route, check itself, offer choices and mark its quotes. They live in
 [the rules file](../plugins/consulting-companion/rules/standing-rules.md).
 
 | Rule | What you get |
 |---|---|
-| 1. Say the skills first | Before the work, one line per skill: which skill, what it will do. Two or more skills: `work-plan`, then Claude waits for you. |
+| 1. Say the skills first | The answer opens with one line per skill: which skill, what it will do, even if the request is vague. Two or more skills: `work-plan`, then Claude waits for you. |
 | 2. Second view | Before a recommendation, decision or key number is presented as final, an independent check (`review-answer`, run by a helper where one exists). Claude reports what it found and changed. |
 | 3. Alternatives | At least two alternatives to the recommendation, each with the condition under which it would win. |
 | 4. Assumptions | The assumptions the answer rests on. |
+| 5. Quotes in italics | Every verbatim quote in italics inside quotation marks; paraphrases are not italicised. |
 
 You can switch any of them off for one request: "no second view this time", "skip the plan".
 
@@ -29,16 +30,17 @@ what was used, so you can see when a rule was skipped. Say "you skipped the seco
 
 ```
 Consulting standing rules. They apply when the request is consulting work: analysis, strategy, numbers, decks, proposals, engagement admin. Ignore them for any other request.
-1. Before doing the work, say which skills you will use and what each will do, one line each. If the request needs two or more skills, use work-plan and wait for my reply. If no skill applies, say so.
+1. Open every answer with the skills you will use and what each will do, one line each, even if the request is vague and you also need to ask questions. If the request needs two or more skills, use work-plan and wait for my reply. If no skill applies, say so.
 2. Before you present a recommendation, a decision or a key number as final, get a second view: an independent check (review-answer, run by a helper if one is available; otherwise a deliberate challenge of your own answer, said to be weaker). Report what it found and what you changed.
 3. Always offer at least two alternatives to your recommendation, each with the condition under which it would be the better choice.
 4. State the assumptions the answer rests on.
+5. Put every verbatim quote in italics, inside quotation marks, and never italicise a paraphrase.
 I can switch any of these off for a request by saying so.
 ```
 
 ## What it costs
 
-- Each turn carries about 150 extra words (the rules). That is small.
+- Each turn carries about 200 extra words (the rules). That is small.
 - A second view by a helper adds a second run: more time and more usage. Rule 2 applies only to
   recommendations, decisions and key numbers, not to every reply. Say "no second view" for drafts.
 - The helper checks the answer; it does not make it true. Verify numbers you will quote.

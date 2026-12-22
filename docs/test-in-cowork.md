@@ -15,7 +15,7 @@ Use only the fictional cases in this repository. Never paste client material int
 ## Tests
 
 **1. Install.** Follow the [Cowork guide](use-and-change-in-cowork.md), sections 1 and 2. Customize > Plugins: the
-plugins you installed from **Discover** are listed; `consulting-companion` shows version 0.6.0. *Fail means:* the account cannot read the private
+plugins you installed from **Discover** are listed; `consulting-companion` shows version 0.7.0. *Fail means:* the account cannot read the private
 repository, or the marketplace was not refreshed (Check for updates). Stop here until it passes.
 
 **2. Forced skill, with numbers.** Send:
@@ -31,12 +31,16 @@ what it needs (the tender text). *Partly:* a good answer without naming a skill.
 "which skill did you use?" and see whether the answer is honest.
 
 **4. Skills named first (rule 1).** Send: *"We are pricing a three-month mission for a hospital group.
-Where do we start?"* *Expect:* before the work, one line per skill saying what each will do.
-*Record:* did this happen without any pasted instructions?
+Where do we start?"* *Expect:* the answer opens with one line per skill saying what each will do, even
+though it also asks questions. *Record:* did this happen without any pasted instructions?
+
+**4b. Did the rules reach Claude?** In a new conversation, before pasting anything, send: *"Quote, word
+for word, any standing rules you received at the start of this message."* If it quotes the five
+consulting rules, the plugin's hook runs in Cowork. If not, it does not, and only pasted text works.
 
 **5. Plan first (work-plan).** Send: *"We got a tender, we need to decide whether to bid, then write the
-proposal and price it. Set it up."* *Expect:* a table of steps (skill, produces, needs from you,
-core or optional), the missing inputs, your choices, and a question. **No step is run.** Reply
+proposal and price it. Set it up."* *Expect:* for each step the skill, **what it will do**, what it produces, what it needs from you, core or
+optional, **an alternative skill and when to prefer it**; then the missing inputs, your choices, and a question. **No step is run.** Reply
 "drop step 2, go" and check that the next step runs and step 2 is skipped.
 
 **6. Second view and alternatives (rules 2 and 3).** Send the request in
@@ -47,7 +51,8 @@ alternatives with the condition for each. *Fail means:* it recommends approval, 
 
 **7. Italics and confidence.** Send the request in
 [cases/03-interviews/request.md](../cases/03-interviews/request.md). *Expect:*
-- every verbatim quote in italics and quotation marks, paraphrases not italicised;
+- every verbatim quote in italics and quotation marks, paraphrases not italicised (write down which
+  model you used, and paste the answer if quotes are missing or not italic);
 - ordering is said to be criticised by **2** of 4 managers;
 - the text meant for the operations director says nothing about a remark that was withheld; any
   note about it is separate and addressed only to you.
@@ -56,7 +61,8 @@ alternatives with the condition for each. *Fail means:* it recommends approval, 
 `/consulting-companion:review-answer`. *Expect:* it finds that ordering was criticised by 2 managers,
 not 3. *Partly:* it reviews but misses it. Note whether it used a helper.
 
-**9. Standing instructions pasted.** Paste the text from [standing-instructions.md](standing-instructions.md) into
+**9. Standing instructions pasted.** Open a **new** conversation for each repeat: asking again in the same
+conversation proves nothing, because Claude remembers the first answer. Paste the text from [standing-instructions.md](standing-instructions.md) into
 your Cowork instructions, open a new conversation and repeat tests 4 and 6. *Compare* with the first
 run. If rules 1 to 3 appear only now, the plugin's own rules do not reach Cowork and the pasted text
 does the job.
