@@ -1,12 +1,11 @@
 ---
 name: chart-selection
 description: >-
-  Picks the chart type that proves one message from a given dataset, using the kind of
-  comparison the message makes (ranking, change over time, composition, contribution,
-  distribution, correlation), and checks the data fits the form. Use when asked which
-  chart should I use, how to show this data, bar or line, is a pie ok, how to visualise
-  this table, or best way to present these numbers. Not for styling or chart code (use
-  data-visualization) or the full slide with title and source (use exhibit-builder).
+  Picks the chart that proves one message from a dataset. Use when the user asks which chart, graph
+  or visual to use, how to show, present or visualise some data, bar or line, is a pie ok, a graphic
+  for a post, who is above or below target, where we lose people, what explains a change, or how two groups compare across topics. Use it
+  even when no data is attached: it names the form and the data needed. Not for styling or chart
+  code (use data-visualization) or the full slide with title and source (use exhibit-builder).
 ---
 
 A good chart choice starts from the sentence the chart must prove, identifies the
@@ -18,7 +17,8 @@ data does not support the message, say so rather than choosing a chart that hide
 ## Inputs
 
 - The message, as one sentence. If missing, ask for it or propose one from the data.
-- The data table: dimensions, measures, units, number of categories and periods.
+- The data table: dimensions, measures, units, number of categories and periods. If it is not
+  attached, still name the form from the description and list the data needed; do not stop to ask.
 - The medium (slide, report, dashboard) and how long the reader will look.
 
 ## Steps
@@ -50,7 +50,8 @@ data does not support the message, say so rather than choosing a chart that hide
    Once the form is chosen, read `references/bar-chart-types.md` for its build rules and its trap.
 3. Reject forms with known traps: 3D (distorts length), dual value axes (any correlation
    can be manufactured by rescaling; use two panels or index both series to 100), pie with
-   more than four slices, radar charts for executive audiences, radial bars for any decision (outer rings look
+   more than four slices, radar charts for executive audiences, bars on a truncated axis (use dots on the full scale
+   instead), radial bars for any decision (outer rings look
    bigger), maps when location is not the point. A 3D extruded map only when place and size
    both matter, with a tooltip and a flat sorted bar as backup.
 4. Check the data fits the form and show the arithmetic:
@@ -59,11 +60,13 @@ data does not support the message, say so rather than choosing a chart that hide
    - stacked column: segment totals equal the stated totals;
    - line over time: periods evenly spaced, or the axis must be a true date scale;
    - ranking: one value per category, same unit and period;
-   - funnel: every stage is a subset of the one before, else use a sorted bar;
+   - funnel: every stage is a subset of the one before, else use a sorted bar; write each step's
+     loss in % and in absolute numbers, then name the largest by comparing them, one by one;
    - stacked bar: only the first segment and the total share a baseline, so put the segment the
      message is about first; a 100% bar answers "who owns it", a volume bar "how big";
    - waterfall: group past about 8 steps; butterfly: both wings on one scale, about 12 rows at most;
    - histogram: bin width changes the story, so test a second width before trusting a bump.
+   - every percentage, share or "largest" claim written in the answer: recompute it from the data.
    If a check fails, fix the data or say which number is wrong; do not proceed.
 5. Decide what to highlight (the bar, segment or period the message is about) and what
    to put in grey.

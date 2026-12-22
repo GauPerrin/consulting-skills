@@ -60,6 +60,8 @@ if the user asks): skill used; files and sources read; helpers (subagents) used 
 the weakest point of this answer; and three numbered improvements the user can pick. Do not state
 token counts or context percentages: they cannot be measured from inside a skill.
 
+If the user asks how to show a result, or no chart is yet chosen, use chart-selection for the form.
+
 Put every verbatim quote in italics, inside quotation marks. Never italicise a paraphrase.
 
 ## Quality checks

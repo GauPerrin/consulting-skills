@@ -77,9 +77,9 @@ Do we make money per customer?
 
 ### Standing rules: say the skills, second view, alternatives
 
-`consulting-companion` makes five rules the habit: Claude opens with the skills it will use and what
-each does, gets a **second view** before a recommendation or key number is final, always offers
-**at least two alternatives**, states its assumptions, and puts verbatim quotes in italics. In Claude Code the plugin adds them to
+`consulting-companion` makes six rules the habit: Claude opens the matching skill instead of answering from memory and says
+which it used, gets a **second view** before a recommendation or key number is final, always offers
+**at least two alternatives**, states its assumptions, puts verbatim quotes in italics, and answers first when data is missing. In Claude Code the plugin adds them to
 every message by itself. In Cowork, paste the text from
 [docs/standing-instructions.md](docs/standing-instructions.md) into your instructions. It is strong
 guidance, not a lock: Claude can still skip a rule, and a second view by the same model family can
@@ -150,7 +150,7 @@ Connecting GitHub to your Claude account does **not** add the skills. The plugin
 2. **Claude Code:** `claude plugin list` shows what is installed. To update:
    `claude plugin marketplace update consulting-skills`, then
    `claude plugin update consulting-quant@consulting-skills`.
-3. Check the version: consulting plugins should show **0.3.0** (companion 0.7.0, delivery 0.3.1, proposal and admin 0.1.0).
+3. Check the version: consulting plugins should show **0.3.0** (companion 0.8.0, quant 0.3.3, delivery 0.3.2, proposal and admin 0.1.0).
 4. **Start a new conversation.** Skills are read when it starts.
 5. Call a skill by name. The Run card only follows an answer in which a skill from this
    repository was used, and it is an instruction, so it can occasionally be skipped.

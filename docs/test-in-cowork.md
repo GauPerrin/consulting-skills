@@ -15,7 +15,7 @@ Use only the fictional cases in this repository. Never paste client material int
 ## Tests
 
 **1. Install.** Follow the [Cowork guide](use-and-change-in-cowork.md), sections 1 and 2. Customize > Plugins: the
-plugins you installed from **Discover** are listed; `consulting-companion` shows version 0.7.0. *Fail means:* the account cannot read the private
+plugins you installed from **Discover** are listed; `consulting-companion` shows version 0.8.0. *Fail means:* the account cannot read the private
 repository, or the marketplace was not refreshed (Check for updates). Stop here until it passes.
 
 **2. Forced skill, with numbers.** Send:

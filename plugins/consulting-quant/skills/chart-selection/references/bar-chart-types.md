@@ -27,7 +27,8 @@ direct labels, and the same colour for the same category in every chart of the d
    the start of each ring. Trap: outer rings read as bigger for the same angle. Not for a budget decision.
 
 6. **Funnel.** Use: sequential stages, each a subset of the one before (pipeline, sign-up flow). Build:
-   stages in order, never sorted; count and percentage of the previous stage on each. Trap: stages that
+   stages in order, never sorted; count and percentage of the previous stage on each. Name the biggest loss only after listing every
+   step's loss, in % and in absolute numbers; they often point to different steps. Trap: stages that
    are not nested. Test every stage against the one before; if one is larger, it is a sorted bar.
 
 7. **Candlestick.** Use: four numbers per period (open, high, low, close), such as prices or latency.
