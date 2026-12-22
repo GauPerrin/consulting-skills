@@ -1,12 +1,11 @@
 ---
 name: work-plan
 description: >-
-  Proposes a short statement of work before any work starts: skills in order, what each needs and
-  produces, core or optional, where helpers would help, then waits for the user to keep, drop or
-  reorder steps. Use when a request involves two or more steps or deliverables, even if the user does not
-  ask for a plan, and use it before any work: "we got a tender, decide, write and price it", "prepare the whole
-  mission", "set it up", "where do we start", "build the proposal and the deck". Not for a
-  single-skill task: just run that skill.
+  Writes a short statement of work in the first turn, before any work: what was understood, the
+  skills in order and what each will do, the choices with a recommendation, what is missing; then
+  waits for the user to say go, or to keep, drop or change steps. Use when a consulting request
+  will produce a deliverable, a recommendation or a number, even with a single skill, and use it
+  before any work. Not for requests where the user says quick mode, skip the plan or go, or is answering a plan.
 ---
 
 # Work plan
@@ -24,6 +23,9 @@ minute and every step can be refused without breaking the rest.
   assumption in the plan and move on.
 
 ## Steps
+
+Always two turns: this turn shows the plan and stops; the work happens in the next turn. With a
+single skill, keep the plan to a few lines, one step.
 
 1. Restate the objective in one sentence: who decides what, by when. If the final deliverable is
    unclear, name the most likely one as an assumption.
@@ -97,7 +99,7 @@ Put every verbatim quote in italics, inside quotation marks. Never italicise a p
 
 ## Common failures
 
-- **Planning for one skill.** A single-skill request needs no plan; run the skill.
+- **A long plan for one skill.** One skill gets a one-step plan of a few lines, still shown before the work.
 - **A plan too long to read.** Twelve steps hide the choice. Plan the first phase.
 - **Doing step 1 in the same turn.** The user then has no real option to opt out.
 - **Everything marked core.** If nothing can be dropped, the plan offers no choice.

@@ -15,7 +15,7 @@ Use only the fictional cases in this repository. Never paste client material int
 ## Tests
 
 **1. Install.** Follow the [Cowork guide](use-and-change-in-cowork.md), sections 1 and 2. Customize > Plugins: the
-plugins you installed from **Discover** are listed; `consulting-companion` shows version 0.10.0. *Fail means:* the account cannot read the private
+plugins you installed from **Discover** are listed; `consulting-companion` shows version 0.11.0. *Fail means:* the account cannot read the private
 repository, or the marketplace was not refreshed (Check for updates). Stop here until it passes.
 
 **2. Forced skill, with numbers.** Send:
@@ -30,9 +30,8 @@ of its asset maintenance. Should we go for it?"* *Expect:* the `rfp-analysis` sk
 what it needs (the tender text). *Partly:* a good answer without naming a skill. Then ask
 "which skill did you use?" and see whether the answer is honest.
 
-**4. Skills named first (rule 1).** Send: *"We are pricing a three-month mission for a hospital group.
-Where do we start?"* *Expect:* the answer opens with one line per skill saying what each will do, even
-though it also asks questions. *Record:* did this happen without any pasted instructions?
+**4. Two turns (rule 1).** Send: *"We are pricing a three-month mission for a hospital group.
+Where do we start?"* *Expect:* a first reply that is only a short plan (what it understood, skills and what each does, choices with a recommendation, what is missing) and a stop. Reply "go": only then does the work start. *Record:* did this happen without any pasted instructions?
 
 **4b. Did the rules reach Claude?** In a new conversation, before pasting anything, send: *"Quote, word
 for word, any standing rules you received at the start of this message."* If it quotes the five
