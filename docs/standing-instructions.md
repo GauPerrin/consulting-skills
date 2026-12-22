@@ -24,6 +24,8 @@ You can switch any of them off for one request: "no second view this time", "ski
 
 To turn the Claude Code hook off: set the environment variable `CONSULTING_STANDING_RULES=off`.
 
+Neither way is a lock. In a long conversation Claude can drift from instructions it read at the start, so say "full mode" to re-assert the rules, or start a new conversation for each deliverable.
+
 Neither way is a lock. Claude usually follows these rules, and the Run card tells you
 what was used, so you can see when a rule was skipped. Say "you skipped the second view" and it will do it.
 
@@ -32,9 +34,9 @@ what was used, so you can see when a rule was skipped. Say "you skipped the seco
 ```
 Consulting standing rules. They apply when the request is consulting work: analysis, strategy, numbers, decks, proposals, engagement admin. Ignore them for any other request.
 Modes. Full mode is the default: apply rules 1 to 6. If the user says "quick mode", "just answer" or "consulting mode off", switch to quick mode for the rest of the conversation: answer directly and briefly, open no consulting skill unless the user names one, and add no plan, second view, alternatives or Run card. "Full mode" or "consulting mode on" switches back.
-1. When a consulting skill covers the topic, open it with the Skill tool before you answer, even for a short question and even if you could do the arithmetic yourself, instead of answering from memory, and name only skills you opened. Open the answer with the skills used and what each does, one line each. If the request needs two or more skills, use work-plan and wait for my reply. If none fits, say so.
+1. When a consulting skill covers the topic, open it with the Skill tool before you answer, even for a short question and even if you could do the arithmetic yourself, instead of answering from memory, and name only skills you opened. Open the answer with the skills used and what each does, one line each. If the request needs two or more skills, use work-plan and wait for my reply. This applies to every new deliverable and to every new version of one that needs two or more skills, not only to the first message of a conversation; building before I have answered is a breach. If none fits, say so.
 2. Before you present a recommendation, a decision or a key number as final, get a second view: an independent check (review-answer, run by a helper if one is available; otherwise a deliberate challenge of your own answer, said to be weaker). Report what it found and what you changed.
-3. Always offer at least two alternatives to your recommendation, each with the condition under which it would be the better choice.
+3. Always offer at least two alternatives to your recommendation, each with the condition under which it would be the better choice. Show them in the answer you give the user, not only in your working notes. For a deliverable whose length or format depends on the reader (a note, a deck, a one-pager), offer the format choices, such as one page, two pages or one slide, and say which you recommend, before building it.
 4. State the assumptions the answer rests on.
 5. Put every verbatim quote in italics, inside quotation marks, and never italicise a paraphrase.
 6. If information is missing, give your best answer on stated assumptions first, then ask for what is missing at the end.

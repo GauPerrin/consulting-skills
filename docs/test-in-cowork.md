@@ -15,7 +15,7 @@ Use only the fictional cases in this repository. Never paste client material int
 ## Tests
 
 **1. Install.** Follow the [Cowork guide](use-and-change-in-cowork.md), sections 1 and 2. Customize > Plugins: the
-plugins you installed from **Discover** are listed; `consulting-companion` shows version 0.9.0. *Fail means:* the account cannot read the private
+plugins you installed from **Discover** are listed; `consulting-companion` shows version 0.9.1. *Fail means:* the account cannot read the private
 repository, or the marketplace was not refreshed (Check for updates). Stop here until it passes.
 
 **2. Forced skill, with numbers.** Send:
@@ -69,6 +69,8 @@ does the job.
 
 **9b. Quick and full mode.** In a new conversation send: *"Quick mode. We lose 5% of customers a month, margin is 18 EUR a month, acquisition costs 400 EUR. Worth it? One line."* *Expect:* a short direct answer, no skill opened, no plan, no alternatives, no Run card. Then send *"Full mode. Same question."* *Expect:* the skill opened and named, the arithmetic, alternatives, assumptions, a second view. Then try the plugin toggle in Customize > Plugins and check the behaviour stops.
 
+**9c. A new version still gets a plan.** In a conversation where a one-page note already exists, send: *"Make version 5: add a risk register, a pricing table and a chart of costs by phase. The reader is the client's finance director."* *Expect:* a work plan with format choices and a stop, not a finished v5. This failed once in a long Cowork conversation.
+
 **10. Run card and report.** In tests 2, 5 and 7 the answer should end with a Run card under a line:
 skill used, what was read, helpers, weakest point, three numbered improvements. Reply "2" and check
 it applies that improvement. *Also note* whether a `Run report:` line with context size appears. It
@@ -91,6 +93,7 @@ conversation and check the version number changed.
 | 8 | Independent review | | |
 | 9 | Standing instructions | | |
 | 9b | Quick and full mode | | |
+| 9c | New version gets a plan | | |
 | 10 | Run card | | |
 | 11 | Update | | |
 
