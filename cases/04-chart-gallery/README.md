@@ -185,3 +185,19 @@ Between the question and the chart, the column "Skill opened" says whether Claud
 | Yes | Diverging bar styled like a bullet (bullet as alternative) | Drawn as the bullet chart, the alternative, to show the form. |
 
 ![15 Bullet](15-bullet.png)
+
+---
+
+# Drawn by the skills themselves
+
+On 2026-12-21 we also asked Claude (Claude Code, all seven plugins, Sonnet at low effort, one run each) to **draw** five of the questions with invented data, with no skill named. The pictures are in [drawn-by-the-skills](drawn-by-the-skills). Some were run twice, after a fix to the skills. Read them as a test of the skills, not as finished charts.
+
+| Question | Picture | What the run did | What is still wrong |
+|---|---|---|---|
+| 3. Countries and products | [100% stacked bar](drawn-by-the-skills/q03-100pct-stacked.png) | Opened `chart-selection`, chose 100% stacked, kept one segment order | Four-colour palette with red and green; fine with direct labels |
+| 13. Counting for non-experts | [stacked bar](drawn-by-the-skills/q13-stacked-not-unit-bar.png) | Opened `chart-selection`, drew labelled stacked bars and listed the unit bar only as an alternative | The reader was meant to *count*, which is the unit bar's case. The earlier recommendation run chose the unit bar, so the choice varies from run to run |
+| 9. Women vs men | [first try](drawn-by-the-skills/q09-butterfly-first-try.png), [after the fix](drawn-by-the-skills/q09-butterfly-after-fix.png) | First try: title overlapped, legend on a value, largest gap at the bottom, and the run asked for permission to edit its own script. After: both skills opened, largest gap on top, shared scale | Small "gap" labels overlap the bars |
+| 11. 30 stores, NPS 41-48 | [first try](drawn-by-the-skills/q11-lollipop-first-try.png), [after the fix](drawn-by-the-skills/q11-lollipop-after-fix.png) | First try: truncated axis 35-50 with sticks, which the rules forbid; the run defended it. After: full 0-100 scale, bottom five in colour | A strong claim in the title ("should be prioritized") not supported by the data |
+| 15. Target vs actual | [first try](drawn-by-the-skills/q15-bullet-first-try.png), [after the fix](drawn-by-the-skills/q15-bullet-after-fix.png) | First try: one value (105%) coloured against its own band. After: bands correct, target line at 100 | It is bars against a target line, not a true bullet chart (no grey bands) |
+
+What changed in the skills after the first tries: `chart-selection` now hands drawing to `data-visualization`, which now says to open the saved picture and fix overlaps, legend placement and band colours before handing it over; a zoomed lollipop axis is allowed only as plain dots with the axis start labelled. The picture check helped, but it is not perfect: look at every chart yourself.

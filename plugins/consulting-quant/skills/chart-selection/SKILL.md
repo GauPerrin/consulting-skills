@@ -31,7 +31,7 @@ data does not support the message, say so rather than choosing a chart that hide
    | Comparison | Default | Use instead when |
    |---|---|---|
    | Ranking of categories | Horizontal bar, sorted | Few items: column |
-   | Ranking, 20+ categories with close values | Lollipop (dot and thin line), sorted | Axis = full natural scale (1-10), not 6.1-7.4: a squeezed axis inflates small gaps |
+   | Ranking, 20+ categories with close values | Lollipop (dot and thin line), sorted | Axis = full natural scale (1-10), not 6.1-7.4: a squeezed axis inflates small gaps. If you must zoom, drop the sticks (plain dot plot) and label the axis start |
    | Subgroups inside categories | Grouped bar, 2-4 subgroups | More than 4: small multiples |
    | Two groups head to head | Butterfly, one shared scale | Sorted by swing: tornado |
    | Value against a target, with context | Bullet chart: bar, target tick, quiet bands | Replaces a gauge or donut |
@@ -70,7 +70,15 @@ data does not support the message, say so rather than choosing a chart that hide
    If a check fails, fix the data or say which number is wrong; do not proceed.
 5. Decide what to highlight (the bar, segment or period the message is about) and what
    to put in grey.
-6. Name one rejected alternative and why, so the user can overrule knowingly.
+6. Compare three options so the user can overrule knowingly: the recommendation; the familiar
+   default most people would draw (a plain bar, a pie, a line) and why it is weaker for this
+   message; and a less familiar form when one solves a named problem of this data (many close values,
+   a target with context, two groups head to head, a non-technical reader who must count). Say
+   when each would win and what a new reader must learn (a key, a sentence). Offer an unfamiliar
+   form only for a stated reason; never for novelty.
+
+If the user also asks you to draw, plot or build the chart, open data-visualization next and follow it
+for the rendering, then look at the saved picture before handing it over.
 
 ## Output format
 
@@ -84,7 +92,10 @@ Encodings: x = [..] with its axis range (zero for bars; the full natural scale f
 Highlight: [element that carries the message]
 Build rules and trap: [2-3 lines for this form, from references/bar-chart-types.md]
 Data fit check: [check] -> [arithmetic] -> [pass | fail: which number]
-Rejected: [chart type] because [reason]
+Options compared:
+  1. [recommended form] - why it fits this message
+  2. [familiar default] - why weaker here, and when it would win
+  3. [less familiar form, or "none needed"] - problem it solves, when it would win, what the reader must learn
 Data needed but missing: [list or none]
 ```
 
@@ -102,7 +113,7 @@ Put every verbatim quote in italics, inside quotation marks. Never italicise a p
 - [ ] Data-fit arithmetic shown and passing (waterfall adds up, parts sum to whole)
 - [ ] No 3D, no dual value axis, no pie above four slices
 - [ ] Highlight element identified
-- [ ] One rejected alternative with a reason
+- [ ] Three options compared: recommended, familiar default, and a less familiar form or "none needed"
 - [ ] The answer ends with the Run card, outside the deliverable, unless the user asked to skip it.
 
 ## Common failures

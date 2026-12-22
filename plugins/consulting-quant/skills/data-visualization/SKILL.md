@@ -28,7 +28,8 @@ labelled "Illustrative" on the chart itself.
 
 1. Scale. Bars, columns and areas start at zero, always: length encodes value. Lines may start
    elsewhere if the axis is labelled and the variation is the point. Dot and lollipop charts may use the full natural
-   scale (1-10, 0-100%) instead of zero, never a squeezed one; say so on the chart. Log scales are
+   scale (1-10, 0-100%) instead of zero, never a squeezed one; say so on the chart. A zoomed axis is
+   acceptable only for plain dots with no sticks, and its start is labelled on the axis. Log scales are
    labelled "log scale". Small multiples share one scale unless each panel says otherwise.
 2. Units and formats. Put the unit once, in the subtitle or axis title ("EUR m, 2021-25").
    Use one number of decimals per chart; round displayed values only, never the data used
@@ -52,7 +53,11 @@ labelled "Illustrative" on the chart itself.
    When the user will ask another AI tool to draw the chart, write the request in three parts:
    the tool or library, the question with the takeaway as title, and the house style (these
    steps). Anything left out is filled with the tool's defaults, usually a rainbow.
-8. Verify after rendering: read back every labelled number from the chart or the code's
+8. Look at the saved picture (open the image file) before handing it over: no text overlapping text,
+   a legend clear of the data and of value labels, the largest item first when sorted, and every value
+   coloured by the band it falls in (a value equal to a threshold goes in the band the key states).
+   Fix what you see and save again.
+9. Verify after rendering: read back every labelled number from the chart or the code's
    label list and compare it with the source table, line by line; recompute any CAGR or
    share shown: CAGR = (end / start)^(1 / years) - 1, with years = number of yearly data
    points minus one; no CAGR if start or end is zero or negative. Report this check.

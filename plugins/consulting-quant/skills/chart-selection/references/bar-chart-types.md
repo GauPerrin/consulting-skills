@@ -50,7 +50,7 @@ direct labels, and the same colour for the same category in every chart of the d
 
 11. **Lollipop.** Use: many categories with close values, where bars become a wall of ink. Build: thin
     line plus dot, sorted; the axis is the full natural scale (1-10, 0-100%), stated; highlight the top
-    and bottom. Trap: a squeezed axis exaggerates small gaps, because the eye reads the dot, not the stick.
+    and bottom. Trap: a squeezed axis exaggerates small gaps, because the eye reads the dot, not the stick. If the axis must be zoomed, remove the sticks and label where the axis starts.
 
 12. **Diverging bar.** Use: values above and below a meaningful middle (target, zero, neutral). Build:
     centred on that middle, sorted; colour by sign with a colour-blind-safe pair; value labels at the ends.
