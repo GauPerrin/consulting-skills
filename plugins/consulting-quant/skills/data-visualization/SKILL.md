@@ -47,7 +47,9 @@ labelled "Illustrative" on the chart itself.
    values, and assert before plotting: segment sums equal stated totals; waterfall start
    plus deltas equals end; no missing or duplicated periods. Make a failed assertion stop
    the script, not draw a wrong chart. Keep styling in one place.
-7. When the user will ask another AI tool to draw the chart, write the request in three parts:
+7. If a chart choice was already made, apply its "Build rules and trap" line (lollipop, bullet,
+   butterfly, funnel, unit bar and the other bar forms). Otherwise apply the rules in these steps.
+   When the user will ask another AI tool to draw the chart, write the request in three parts:
    the tool or library, the question with the takeaway as title, and the house style (these
    steps). Anything left out is filled with the tool's defaults, usually a rainbow.
 8. Verify after rendering: read back every labelled number from the chart or the code's

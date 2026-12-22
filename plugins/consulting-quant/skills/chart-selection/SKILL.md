@@ -47,6 +47,7 @@ data does not support the message, say so rather than choosing a chart that hide
    | Correlation | Scatter | Third measure: bubble size, sparingly |
    | Deviation from target | Diverging bar | Over time: line with target line |
 
+   Once the form is chosen, read `references/bar-chart-types.md` for its build rules and its trap.
 3. Reject forms with known traps: 3D (distorts length), dual value axes (any correlation
    can be manufactured by rescaling; use two panels or index both series to 100), pie with
    more than four slices, radar charts for executive audiences, radial bars for any decision (outer rings look
@@ -78,6 +79,7 @@ Recommended chart: [type], [orientation], sorted by [..]
 Encodings: x = [..] with its axis range (zero for bars; the full natural scale for dots, e.g. 1-10, never
   the data's own min-max), y = [..], colour = [highlight vs grey], labels = [direct, unit]
 Highlight: [element that carries the message]
+Build rules and trap: [2-3 lines for this form, from references/bar-chart-types.md]
 Data fit check: [check] -> [arithmetic] -> [pass | fail: which number]
 Rejected: [chart type] because [reason]
 Data needed but missing: [list or none]
