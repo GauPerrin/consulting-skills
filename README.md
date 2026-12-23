@@ -75,6 +75,27 @@ Describe the task, or call a skill by name with `/plugin-name:skill-name`:
 Do we make money per customer?
 ```
 
+### Start short: `/consulting`
+
+You do not need to remember the long names (`/consulting-quant:unit-economics`). Type `/` and the
+letters **consulting**, then pick **consulting** in the list. It is the on switch and the way in:
+
+| You type | You get |
+|---|---|
+| `/consulting` | Full mode on for the conversation, and one question: the mission, who reads it, the deadline. Your answer gets a plan for the whole mission |
+| `/consulting menu` | A one-screen menu: seven groups, three or four skills each, with the plugin that holds them |
+| `/consulting issue-tree` | What that skill does, what it needs, what it is often followed by, and its full command |
+| `/consulting` and your situation | A short plan first (the work-plan), with the full command of each step, so you learn the names as you use them |
+| `/consulting off` | Quick mode: short direct answers, no plan. `/consulting` brings the full mode back |
+
+The companion is on by default; `/consulting` makes it explicit and starts the mission properly. Every plan
+and explanation ends with the full command to type next time. What we checked: the full form
+`/consulting-companion:consulting` works in all five uses, and the plain sentence "consulting menu" or
+"which consulting skills do you have?" opens it. What we could not check: whether the bare `/consulting`
+is accepted in your Cowork window; test 14 of the [checklist](docs/test-in-cowork.md) tells you. If it is
+not, use the full form or the sentence. A shorter alias such as `ccs` makes sense only if test 14 shows
+that short names work.
+
 ### Standing rules: say the skills, second view, alternatives
 
 `consulting-companion` makes seven rules the habit: Claude opens the matching skill instead of answering from memory and says
@@ -152,7 +173,7 @@ Connecting GitHub to your Claude account does **not** add the skills. The plugin
 2. **Claude Code:** `claude plugin list` shows what is installed. To update:
    `claude plugin marketplace update consulting-skills`, then
    `claude plugin update consulting-quant@consulting-skills`.
-3. Check the version: consulting plugins should show **0.3.0** (companion 0.11.0, quant 0.3.3, delivery 0.3.2, proposal and admin 0.1.0).
+3. Check the version: consulting plugins should show **0.3.0** (companion 0.12.0, quant 0.3.3, delivery 0.3.2, proposal and admin 0.1.0).
 4. **Start a new conversation.** Skills are read when it starts.
 5. Call a skill by name. The Run card only follows an answer in which a skill from this
    repository was used, and it is an instruction, so it can occasionally be skipped.

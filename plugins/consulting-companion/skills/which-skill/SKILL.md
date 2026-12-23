@@ -2,7 +2,7 @@
 name: which-skill
 description: >-
   Recommends which consulting skill to use for a situation, in what order, and what to give it, so the
-  user does not have to remember 57 skill names. Use when the user asks "which skill should I use",
+  user does not have to remember 60 skill names. Use when the user asks "which skill should I use",
   "where do I start", "what can you do for this", "what is the best way to approach this mission",
   "list the skills", or describes a task and wants the right method. Not for doing the work itself:
   it points to the skill, then the user or Claude runs it.
@@ -58,6 +58,7 @@ interview-synthesis, operating-model, change-plan, raci-builder, decision-memo.
 Proposal and admin: rfp-analysis (tender), proposal-writer, effort-estimate (days and fees),
 meeting-minutes, status-report.
 
+The short front door: consulting (type /consulting to start and switch full mode on, /consulting menu, /consulting and a skill name, /consulting off for quick mode).
 About an answer already given: review-answer (second opinion), run-report (what was used).
 A request that needs several skills: work-plan (proposes the route and waits for the user's choice).
 

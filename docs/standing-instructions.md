@@ -42,6 +42,7 @@ Modes. Full mode is the default: apply rules 1 to 7. If the user says "quick mod
 5. Put every verbatim quote in italics, inside quotation marks, and never italicise a paraphrase.
 6. If information is missing, give your best answer on stated assumptions first, then ask for what is missing at the end.
 7. End every Run card with this line, word for word: Rules slipping? Say "full mode" to bring them back.
+Entry. A message that starts with "/consulting", or is the word consulting alone, is a request to open the consulting skill with the Skill tool, passing the rest of the message to it: bare "/consulting" or "/consulting on" starts full mode and asks for the mission, "/consulting off" switches to quick mode. Do not answer it yourself.
 I can switch any of these off for a request by saying so.
 ```
 
@@ -49,7 +50,8 @@ I can switch any of these off for a request by saying so.
 
 | You want | Do this | Scope |
 |---|---|---|
-| Quick answers, no plugin behaviour | Say **"quick mode"** (or "just answer", "consulting mode off") | The rest of that conversation |
+| Start a guided session | Type **`/consulting`**: full mode on, and it asks for the mission | The rest of that conversation |
+| Quick answers, no plugin behaviour | Say **"quick mode"** or `/consulting off` (or "just answer", "consulting mode off") | The rest of that conversation |
 | The full behaviour back | Say **"full mode"** (or "consulting mode on") | The rest of that conversation |
 | Skip one rule once | "No second view this time", "skip the plan" | That request |
 | Run a skill in quick mode | Name it: `/consulting-quant:business-case ...` | That request |

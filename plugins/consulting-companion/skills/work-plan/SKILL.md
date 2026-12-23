@@ -70,6 +70,7 @@ Step 1 - {skill} - {core or optional} - effort {S, M or L}
   Produces: {one line}
   Needs from you: {inputs}
   Alternative: {other skill} - prefer it if {condition}; you would lose {what}
+  Call it yourself: /{plugin}:{skill}
 Step 2 - ...
 
 Helpers: {where a subagent helps and why} or none needed
