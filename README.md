@@ -1,11 +1,57 @@
-# Consulting skills
+# Consulting skills for Claude
 
-Fifty skills for consulting work, five for proposals and engagement admin, and a **companion**
-plugin that shows what went into an answer and helps you improve it. With fictional cases, and a guide to what you can and
-cannot change in **Cowork** or **Claude Code**.
+60 ready-made methods ("skills") for consulting work: frame a problem, size a market, build a business
+case, draft a proposal, structure a deck. A **companion** makes Claude plan first, say which skills it
+uses and what each does, get a second view, and offer alternatives. Every case in this repository is
+fictional. Made for **Cowork**; it also works in **Claude Code**.
 
-**Status (2026-12-20): draft for pilot.** No consultant has reviewed it yet. Keep this repository
-private and never add client names, data or documents to it.
+## Start here: five minutes in Cowork
+
+1. **Add the catalogue.** Customize > Plugins > **Add > Add marketplace**, then type `GauPerrin/consulting-skills`.
+   If the repository is private, connect GitHub when asked and give the Claude GitHub App access to it.
+2. **Install what you need.** Open **Discover** and click **Install** on `consulting-companion` first,
+   then on one to three others (table below). Do not install all seven: Claude reads every description,
+   and too many get cut.
+3. **Open a new conversation** (skills are read when it starts) and type **`/consulting`**.
+   It switches the companion on and asks one question: the mission, who reads the result, the deadline.
+4. **Read the plan, then answer `go`.** Claude first writes a short plan: the skills it will use, what
+   each does, the choices it recommends, what is missing. It does no work until you say `go`, or keep,
+   drop or change steps.
+5. **Get the work, with the checks.** You get the answer, the assumptions, at least two alternatives, a
+   second opinion from a separate check, and a short **Run card** with three numbered ways to improve
+   it. Reply with a number to apply one.
+
+| Plugin | Install it for | Skills |
+|---|---|---|
+| `consulting-companion` | Always: plan first, the `/consulting` menu, second opinion, what was used | 5 |
+| `consulting-framing` | A vague request, a question to break down, an argument to structure, many sources to read | 10 |
+| `consulting-strategy` | Market size, competitors, an industry, strategic options, growth | 10 |
+| `consulting-quant` | Business case, unit economics, scenarios, KPIs, which chart | 10 |
+| `consulting-deck` | A steering-committee deck: storyline, titles, layout, roadmap, risks | 10 |
+| `consulting-delivery` | Pricing, interviews, surveys, decision memo, deck check before sending | 10 |
+| `consulting-proposal-admin` | A tender, a proposal, a fee estimate, minutes, a status report | 5 |
+
+**Four things to type**
+
+| You want | Type |
+|---|---|
+| To start, or to see the skills | `/consulting` or `/consulting menu` |
+| To know what one skill does | `/consulting issue-tree` (any skill name) |
+| Simple answers, no plan | `/consulting off`, or say **"quick mode"** |
+| The checks back after a long chat | Say **"full mode"** |
+
+If `/consulting` is not in the `/` menu of your window, type the full form `/consulting-companion:consulting`
+or the sentence *"consulting menu"*; both work. In **Claude Code**: `/plugin marketplace add GauPerrin/consulting-skills`,
+then `/plugin install consulting-companion@consulting-skills`.
+
+**In an ordinary chat window** (outside Cowork or Claude Code) we have not tested the plugins. There,
+paste the text of [docs/standing-instructions.md](docs/standing-instructions.md) into your instructions
+to get the plan, alternatives and second view, and ask for a method by name.
+
+**Status (2026-12-25): draft for a first trial.** No consultant has reviewed it. The numbers in the skills are
+working defaults, most skills have not run on real work, and the Cowork steps above have not yet been tried on a
+real account. Test it with [docs/test-in-cowork.md](docs/test-in-cowork.md) and send back what fails. Never put
+client names, data or documents in this repository or in a test.
 
 Settings, menus and commands below were checked against Anthropic's documentation on 2026-12-20.
 They move often, so recheck before training anyone on them. "Not confirmed" means exactly that.
@@ -108,7 +154,7 @@ every message by itself. In Cowork, paste the text from
 guidance, not a lock: Claude can still skip a rule, and a second view by the same model family can
 share its blind spots. Switch a rule off for one request by saying so.
 
-To check all this in Cowork, follow [docs/test-in-cowork.md](docs/test-in-cowork.md) (about 45 minutes).
+To check all this in Cowork, follow [docs/test-in-cowork.md](docs/test-in-cowork.md) (about an hour).
 
 ### Plan first, then work
 
@@ -137,7 +183,7 @@ The repository does not choose anything. It is only where your skills are stored
   simple that Claude answers directly, if your words are far from the description, if too many
   skills are installed and descriptions are cut, or if another skill of yours fits better.
 - A test from this repository: *"A water utility sent us a tender for an audit of its asset
-  maintenance... Should we go for it?"*, with no skill named and all 57 available, led to
+  maintenance... Should we go for it?"*, with no skill named and all 60 available, led to
   `rfp-analysis`.
 
 To change when a skill is picked, edit its `description`.
@@ -147,7 +193,7 @@ To change when a skill is picked, edit its `description`.
 ```
 marketplace  consulting-skills        the catalogue (your GitHub repository)
   plugin     consulting-companion     an installable bundle; there are 7
-    skill    run-report               one method Claude can follow; there are 58
+    skill    run-report               one method Claude can follow; there are 60
 ```
 
 Adding the marketplace only adds the **catalogue**. Each **plugin** is then installed separately
@@ -173,7 +219,7 @@ Connecting GitHub to your Claude account does **not** add the skills. The plugin
 2. **Claude Code:** `claude plugin list` shows what is installed. To update:
    `claude plugin marketplace update consulting-skills`, then
    `claude plugin update consulting-quant@consulting-skills`.
-3. Check the version: consulting plugins should show **0.3.0** (companion 0.12.0, quant 0.3.3, delivery 0.3.2, proposal and admin 0.1.0).
+3. Check the version: consulting plugins should show **0.3.0** (companion 0.12.0, quant 0.3.5, delivery 0.3.2, proposal and admin 0.1.0).
 4. **Start a new conversation.** Skills are read when it starts.
 5. Call a skill by name. The Run card only follows an answer in which a skill from this
    repository was used, and it is an instruction, so it can occasionally be skipped.

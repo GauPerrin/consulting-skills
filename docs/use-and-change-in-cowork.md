@@ -10,7 +10,7 @@ Checked against Anthropic's documentation on 2026-12-21
 - Ask whether your employer allows personal marketplaces and uploads. On a Team or Enterprise
   account an owner can block them (Organization settings > Plugins & skills).
 - Check the policy on bringing your own material to work, and who owns it once there.
-- Keep this repository **private** and never add client data, names or documents to it.
+- Never add client data, names or documents to this repository, private or public.
 - You need a paid plan, with code execution switched on for skills.
 
 ## 2. Install
@@ -70,7 +70,7 @@ In **Customize > Plugins**, use **Check for updates** on the marketplace, or tur
 
 ## 6. Test it
 
-Follow [test-in-cowork.md](test-in-cowork.md), about 45 minutes.
+Follow [test-in-cowork.md](test-in-cowork.md), about an hour.
 
 ## 7. If something is wrong
 
