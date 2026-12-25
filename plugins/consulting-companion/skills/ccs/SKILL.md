@@ -1,14 +1,14 @@
 ---
-name: consulting
+name: ccs
 description: >-
-  Starts a guided consulting session with one short command. /consulting switches full mode on and asks
-  for the mission; /consulting menu shows the skills; with a skill name it explains that skill; with a
-  situation it gives a plan; /consulting off switches to quick mode. Use whenever a message starts with
-  /consulting, and when the user asks how to start, switch the companion on or off, or what a named
-  skill does. Not for doing the analysis: it starts, points to a skill, or hands a situation to work-plan.
+  CCS, Consulting Companion Start: one short command that switches the companion on and guides the mission.
+  /ccs asks for the mission and plans; /ccs menu lists the skills; with a skill name it explains that skill;
+  with a situation it gives a plan; /ccs off switches to quick mode. Use whenever a message starts with /ccs
+  or /consulting, or says consulting menu, or asks how to start or switch the companion on or off. Not for
+  doing the analysis: it starts, points to a skill, or hands a situation to work-plan.
 ---
 
-# Consulting
+# CCS (Consulting Companion Start)
 
 The skills have long names (`/consulting-quant:unit-economics`) that nobody remembers. This skill is the
 short way in and the on switch: one word to type, then the companion guides the mission, and it teaches
@@ -16,7 +16,7 @@ the long names as it goes so the user can call them directly next time.
 
 ## Inputs
 
-What follows `/consulting`, if anything. Five cases:
+What follows `/ccs`, if anything. Five cases:
 
 1. **Nothing, or "on"**: start the session.
 2. **"menu" or "list"**: show the menu.
@@ -31,7 +31,7 @@ What follows `/consulting`, if anything. Five cases:
 2. **Case 1, start.** Say that full mode is on for the rest of the conversation, in one line, and what
    that means: a plan first, the skills named, a second view, alternatives. Then ask one question only:
    the mission, who reads the result, and the deadline. Add the four ways to continue (menu, a skill
-   name, `/consulting` and a situation, `/consulting off`). Run no skill and write no plan yet.
+   name, `/ccs` and a situation, `/ccs off`). Run no skill and write no plan yet.
    When the user answers, open `work-plan` for the whole mission, so the route is proposed once and the
    user keeps, drops or reorders steps before any work.
 3. **Case 2, menu.** Show the menu in the format below. Run no skill and write no plan: it is a map.
@@ -39,7 +39,7 @@ What follows `/consulting`, if anything. Five cases:
    format below, with the exact command and its plugin prefix. Do not run the skill unless asked.
 5. **Case 4, off.** Say that quick mode is on for the rest of the conversation: short direct answers,
    no skill opened unless named, no plan, no second view, no alternatives, no Run card, and that
-   `/consulting` brings it back. Then follow quick mode from that point.
+   `/ccs` brings it back. Then follow quick mode from that point.
 6. **Case 5, situation.** Full mode is switched on. Open `work-plan` with the Skill tool and follow its
    format, including the closing line that asks the user to reply go or change it. Stop there. Do the
    work only in the next turn.
@@ -76,11 +76,11 @@ Start (case 1):
 
 ```
 Consulting mode is on for this conversation: I will plan first, name the skills I use and what each does,
-get a second view, and offer alternatives. Say /consulting off (or "quick mode") to stop.
+get a second view, and offer alternatives. Say /ccs off (or "quick mode") to stop.
 
 One question to start: what is the mission, who reads the result, and when is it due?
 
-Or: /consulting menu (the skills) - /consulting {skill name} (what it does) - /consulting {your situation} (a plan)
+Or: /ccs menu (the skills) - /ccs {skill name} (what it does) - /ccs {your situation} (a plan)
 ```
 
 Menu (case 2):
@@ -96,7 +96,7 @@ Delivery and people   consulting-delivery  decision-memo, interview-synthesis, p
 Proposal and admin    consulting-proposal-admin  rfp-analysis (tender), proposal-writer, effort-estimate, meeting-minutes, status-report
 This tool             consulting-companion work-plan (plan first), which-skill (one recommendation), review-answer (second opinion), run-report
 
-Try: /consulting issue-tree    or    /consulting we got a tender and must decide whether to bid
+Try: /ccs issue-tree    or    /ccs we got a tender and must decide whether to bid
 Full call: /{plugin}:{skill}, for example /consulting-quant:unit-economics
 ```
 

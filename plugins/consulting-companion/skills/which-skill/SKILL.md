@@ -58,7 +58,7 @@ interview-synthesis, operating-model, change-plan, raci-builder, decision-memo.
 Proposal and admin: rfp-analysis (tender), proposal-writer, effort-estimate (days and fees),
 meeting-minutes, status-report.
 
-The short front door: consulting (type /consulting to start and switch full mode on, /consulting menu, /consulting and a skill name, /consulting off for quick mode).
+The short front door: ccs (type /ccs to start and switch full mode on, /ccs menu, /ccs and a skill name, /ccs off for quick mode).
 About an answer already given: review-answer (second opinion), run-report (what was used).
 A request that needs several skills: work-plan (proposes the route and waits for the user's choice).
 

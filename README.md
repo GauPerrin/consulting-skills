@@ -5,25 +5,35 @@ case, draft a proposal, structure a deck. A **companion** makes Claude plan firs
 uses and what each does, get a second view, and offer alternatives. Every case in this repository is
 fictional. Made for **Cowork**; it also works in **Claude Code**.
 
-## Start here: five minutes in Cowork
+## Turnkey: install once, then type `/ccs`
 
-1. **Add the catalogue.** Customize > Plugins > **Add > Add marketplace**, then type `GauPerrin/consulting-skills`.
-   If the repository is private, connect GitHub when asked and give the Claude GitHub App access to it.
-2. **Install what you need.** Open **Discover** and click **Install** on `consulting-companion` first,
-   then on one to three others (table below). Do not install all seven: Claude reads every description,
-   and too many get cut.
-3. **Open a new conversation** (skills are read when it starts) and type **`/consulting`**.
-   It switches the companion on and asks one question: the mission, who reads the result, the deadline.
-4. **Read the plan, then answer `go`.** Claude first writes a short plan: the skills it will use, what
-   each does, the choices it recommends, what is missing. It does no work until you say `go`, or keep,
-   drop or change steps.
-5. **Get the work, with the checks.** You get the answer, the assumptions, at least two alternatives, a
-   second opinion from a separate check, and a short **Run card** with three numbered ways to improve
-   it. Reply with a number to apply one.
+You do not have to learn 60 skill names. **CCS** (Consulting Companion Start) is the one short command
+that switches the companion on and walks you through the skills that fit your request.
+
+```
+ 1. Add the catalogue once       Customize > Plugins > Add > Add marketplace > GauPerrin/consulting-skills
+ 2. Install the plugins          Discover > Install: consulting-companion first, then the others you want
+ 3. Type  /ccs                   in a new conversation: the companion is on, and asks about your mission
+ 4. Answer in one line           mission, who reads the result, the deadline
+ 5. Read the plan, say  go       it lists the skills it will use and what each does, then works
+```
+
+What `/ccs` does for you, whatever the mission:
+
+- **It picks the skills.** Installed skills are the toolbox; `/ccs` is the guide who chooses from it, in order,
+  and shows the full name of each so you learn them as you go.
+- **It plans before it works.** You see the steps, the choices with a recommendation and what is missing,
+  and you keep, drop or change steps before anything is built.
+- **It checks itself.** A second opinion from a separate check, at least two alternatives, the assumptions,
+  and a short Run card with three numbered ways to improve the answer. Reply with a number to apply one.
+- **It steps back when you want.** `/ccs off` (or "quick mode") for a simple decision; `/ccs` or "full mode" to bring it back.
+
+The repository is public, so adding it needs no GitHub connection. Install only what you need: Claude reads
+every description, and too many get cut.
 
 | Plugin | Install it for | Skills |
 |---|---|---|
-| `consulting-companion` | Always: plan first, the `/consulting` menu, second opinion, what was used | 5 |
+| `consulting-companion` | Always: `/ccs`, plan first, second opinion, what was used | 5 |
 | `consulting-framing` | A vague request, a question to break down, an argument to structure, many sources to read | 10 |
 | `consulting-strategy` | Market size, competitors, an industry, strategic options, growth | 10 |
 | `consulting-quant` | Business case, unit economics, scenarios, KPIs, which chart | 10 |
@@ -35,13 +45,13 @@ fictional. Made for **Cowork**; it also works in **Claude Code**.
 
 | You want | Type |
 |---|---|
-| To start, or to see the skills | `/consulting` or `/consulting menu` |
-| To know what one skill does | `/consulting issue-tree` (any skill name) |
-| Simple answers, no plan | `/consulting off`, or say **"quick mode"** |
+| To start, or to see the skills | `/ccs` or `/ccs menu` |
+| To know what one skill does | `/ccs issue-tree` (any skill name) |
+| Simple answers, no plan | `/ccs off`, or say **"quick mode"** |
 | The checks back after a long chat | Say **"full mode"** |
 
-If `/consulting` is not in the `/` menu of your window, type the full form `/consulting-companion:consulting`
-or the sentence *"consulting menu"*; both work. In **Claude Code**: `/plugin marketplace add GauPerrin/consulting-skills`,
+If `/ccs` is not in the `/` menu of your window, type the full form `/consulting-companion:ccs` or the
+sentence *"consulting menu"*; both work. In **Claude Code**: `/plugin marketplace add GauPerrin/consulting-skills`,
 then `/plugin install consulting-companion@consulting-skills`.
 
 **In an ordinary chat window** (outside Cowork or Claude Code) we have not tested the plugins. There,
@@ -51,7 +61,8 @@ to get the plan, alternatives and second view, and ask for a method by name.
 **Status (2026-12-25): draft for a first trial.** No consultant has reviewed it. The numbers in the skills are
 working defaults, most skills have not run on real work, and the Cowork steps above have not yet been tried on a
 real account. Test it with [docs/test-in-cowork.md](docs/test-in-cowork.md) and send back what fails. Never put
-client names, data or documents in this repository or in a test.
+client names, data or documents in this repository or in a test. No licence is granted yet: you may
+read and try it; ask the author before reusing it.
 
 Settings, menus and commands below were checked against Anthropic's documentation on 2026-12-20.
 They move often, so recheck before training anyone on them. "Not confirmed" means exactly that.
@@ -121,23 +132,23 @@ Describe the task, or call a skill by name with `/plugin-name:skill-name`:
 Do we make money per customer?
 ```
 
-### Start short: `/consulting`
+### Start short: `/ccs`
 
 You do not need to remember the long names (`/consulting-quant:unit-economics`). Type `/` and the
 letters **consulting**, then pick **consulting** in the list. It is the on switch and the way in:
 
 | You type | You get |
 |---|---|
-| `/consulting` | Full mode on for the conversation, and one question: the mission, who reads it, the deadline. Your answer gets a plan for the whole mission |
-| `/consulting menu` | A one-screen menu: seven groups, three or four skills each, with the plugin that holds them |
-| `/consulting issue-tree` | What that skill does, what it needs, what it is often followed by, and its full command |
-| `/consulting` and your situation | A short plan first (the work-plan), with the full command of each step, so you learn the names as you use them |
-| `/consulting off` | Quick mode: short direct answers, no plan. `/consulting` brings the full mode back |
+| `/ccs` | Full mode on for the conversation, and one question: the mission, who reads it, the deadline. Your answer gets a plan for the whole mission |
+| `/ccs menu` | A one-screen menu: seven groups, three or four skills each, with the plugin that holds them |
+| `/ccs issue-tree` | What that skill does, what it needs, what it is often followed by, and its full command |
+| `/ccs` and your situation | A short plan first (the work-plan), with the full command of each step, so you learn the names as you use them |
+| `/ccs off` | Quick mode: short direct answers, no plan. `/ccs` brings the full mode back |
 
-The companion is on by default; `/consulting` makes it explicit and starts the mission properly. Every plan
+The companion is on by default; `/ccs` makes it explicit and starts the mission properly. Every plan
 and explanation ends with the full command to type next time. What we checked: the full form
-`/consulting-companion:consulting` works in all five uses, and the plain sentence "consulting menu" or
-"which consulting skills do you have?" opens it. What we could not check: whether the bare `/consulting`
+`/consulting-companion:ccs` works in all five uses, and the plain sentence "consulting menu" or
+"which consulting skills do you have?" opens it. What we could not check: whether the bare `/ccs`
 is accepted in your Cowork window; test 14 of the [checklist](docs/test-in-cowork.md) tells you. If it is
 not, use the full form or the sentence. A shorter alias such as `ccs` makes sense only if test 14 shows
 that short names work.
@@ -219,7 +230,7 @@ Connecting GitHub to your Claude account does **not** add the skills. The plugin
 2. **Claude Code:** `claude plugin list` shows what is installed. To update:
    `claude plugin marketplace update consulting-skills`, then
    `claude plugin update consulting-quant@consulting-skills`.
-3. Check the version: consulting plugins should show **0.3.0** (companion 0.12.0, quant 0.3.5, delivery 0.3.2, proposal and admin 0.1.0).
+3. Check the version: consulting plugins should show **0.3.0** (companion 0.13.0, quant 0.3.5, delivery 0.3.2, proposal and admin 0.1.0).
 4. **Start a new conversation.** Skills are read when it starts.
 5. Call a skill by name. The Run card only follows an answer in which a skill from this
    repository was used, and it is an instruction, so it can occasionally be skipped.

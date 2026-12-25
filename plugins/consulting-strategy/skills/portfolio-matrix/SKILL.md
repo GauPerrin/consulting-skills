@@ -1,7 +1,7 @@
 ---
 name: portfolio-matrix
 description: >-
-  Places several business units or product lines on a growth-share or nine-box matrix with stated axes and thresholds, and derives where to invest, hold, harvest or exit, with a cash check. Use when the user asks "which businesses should we invest in", "review our portfolio", "where should the capital go", "which lines should we divest" or mentions a BCG or GE-McKinsey nine-box. Not for one unit's growth moves (use growth-strategy) or a single either-or decision such as exiting one business (use strategic-options).
+  Places several business units or product lines on a growth-share or nine-box matrix with stated axes and thresholds, and derives where to invest, hold, harvest or exit, with a cash check. Use when the user asks "which businesses should we invest in", "review our portfolio", "where should the capital go", "which lines should we divest" or mentions a growth-share matrix or a nine-box. Not for one unit's growth moves (use growth-strategy) or a single either-or decision such as exiting one business (use strategic-options).
 ---
 
 # Portfolio matrix
@@ -23,7 +23,7 @@ Ask at most three blocking questions; otherwise proceed with stated assumptions.
 1. **Define units** by market and economics, not by org chart. Define each unit's market once and justify it: narrowing a market turns a follower into a leader.
 2. **Choose the matrix.**
    - Growth-share: when units are in markets where scale drives cost and share is measurable.
-   - Nine-box (GE-McKinsey): when share or growth alone misses what matters (regulated, fragmented, project-based or service businesses).
+   - Nine-box (industry attractiveness against business strength, as used by top-tier consulting firms): when share or growth alone misses what matters (regulated, fragmented, project-based or service businesses).
 3. **State the axes and thresholds.**
    - Growth-share. Vertical: annual market growth (not unit growth), same period for all, real or nominal stated; default split at the revenue-weighted average of the portfolio's markets, or a stated corporate rate (10% is a common convention). Horizontal: relative market share = own share / largest competitor's share; split at 1.0x, log scale. Leader: ratio above 1.
    - Nine-box. Attractiveness and business strength, each a weighted score from 1 to 5 over three to six factors with anchors, weights totalling 100%. Bands (thirds of the scale, a working default): low below 2.34, medium 2.34 to below 3.67, high 3.67 and above. Same factors and weights for every unit; strength is relative to competitors.

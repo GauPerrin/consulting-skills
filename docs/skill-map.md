@@ -3,7 +3,7 @@
 You do not need to remember them. Describe your situation in plain words and Claude picks.
 Use this page when you want to choose yourself, or when Claude picked something else.
 To force one, type `/plugin-name:skill-name`, for example `/consulting-quant:unit-economics`.
-To start without remembering any name, type `/consulting` (full mode on, it asks for the mission), `/consulting menu` (the skills), `/consulting issue-tree` (what a skill does and its full command), `/consulting` and your situation (a plan), or `/consulting off` (quick mode).
+To start without remembering any name, type `/ccs` (full mode on, it asks for the mission), `/ccs menu` (the skills), `/ccs issue-tree` (what a skill does and its full command), `/ccs` and your situation (a plan), or `/ccs off` (quick mode).
 To ask for a recommendation, say "which skill should I use for this?" (that is `which-skill`).
 
 ## By situation
@@ -35,7 +35,7 @@ To ask for a recommendation, say "which skill should I use for this?" (that is `
 | Needing buy-in | `stakeholder-map` | `decision-memo` |
 | Writing up a meeting | `meeting-minutes` | |
 | Reporting progress | `status-report` | |
-| Not knowing where to start | `consulting` | the skill it points to |
+| Not knowing where to start | `ccs` | the skill it points to |
 | Starting a mission with several steps | `work-plan` | the skills it proposes |
 | Wanting a second opinion | `review-answer` | |
 | Wondering what Claude used | `run-report` | |

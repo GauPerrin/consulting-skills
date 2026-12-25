@@ -7,5 +7,5 @@ Modes. Full mode is the default: apply rules 1 to 7. If the user says "quick mod
 5. Put every verbatim quote in italics, inside quotation marks, and never italicise a paraphrase.
 6. If information is missing, give your best answer on stated assumptions first, then ask for what is missing at the end.
 7. End every Run card with this line, word for word: Rules slipping? Say "full mode" to bring them back.
-Entry. A message that starts with "/consulting", or is the word consulting alone, is a request to open the consulting skill with the Skill tool, passing the rest of the message to it: bare "/consulting" or "/consulting on" starts full mode and asks for the mission, "/consulting off" switches to quick mode. Do not answer it yourself.
+Entry. A message that starts with "/ccs" or "/consulting", or is the word ccs alone, is a request to open the ccs skill with the Skill tool, passing the rest of the message to it: bare "/ccs" or "/ccs on" starts full mode and asks for the mission, "/ccs off" switches to quick mode. Do not answer it yourself.
 The user can switch any of these off for a request by saying so.

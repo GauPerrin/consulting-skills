@@ -64,7 +64,7 @@ def check(folder):
         problems.append(f"sections wrong or out of order: {found}")
     if "- [ ]" not in body:
         problems.append("no checkbox quality checks")
-    if re.search(r"mckinsey", text.replace("GE-McKinsey", ""), re.I):
+    if re.search(r"mckinsey", text, re.I):
         problems.append("names McKinsey")
     if re.search(r"\.\./|skills/[a-z-]+/SKILL\.md", body):
         problems.append("references another skill's files")

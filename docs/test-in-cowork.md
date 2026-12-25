@@ -3,7 +3,7 @@
 About 60 minutes. It tells you what works in Cowork, what does not, and what to change.
 Use only the fictional cases in this repository. Never paste client material into a test.
 
-Since version 0.11.0 (the short `/consulting` entry arrived in 0.12.0), **full mode works in two turns**: Claude first sends a short plan (a statement of
+Since version 0.11.0, **full mode works in two turns**, and since 0.13.0 the short entry is `/ccs`: Claude first sends a short plan (a statement of
 work) and stops; the work starts only after you reply `go` or change the plan. So most tests below
 have a **Turn 1** (the plan) and a **Turn 2** (you reply, then the work). Writing "go" is part of the test.
 
@@ -24,7 +24,7 @@ have a **Turn 1** (the plan) and a **Turn 2** (you reply, then the work). Writin
 
 **1. Install.** Follow the [Cowork guide](use-and-change-in-cowork.md), sections 1 and 2.
 *Do:* Customize > Plugins; install each plugin from **Discover**.
-*Expect:* the plugins are listed; `consulting-companion` shows version 0.12.0.
+*Expect:* the plugins are listed; `consulting-companion` shows version 0.13.0.
 *Fail means:* the account cannot read the private repository (reconnect GitHub and the Claude GitHub
 App), or the marketplace was not refreshed (Check for updates). Stop here until it passes.
 
@@ -126,16 +126,16 @@ fictional client, invented figures), send it as a normal request, and score thre
 was the plan useful, were the alternatives real, did the second view find something. This is the only
 test that tells you whether the pack helps *you*; the others only check that it runs.
 
-**14. The short entry `/consulting`.** In a new conversation, type `/consulting` and see what the `/` menu
+**14. The short entry `/ccs`.** In a new conversation, type `/ccs` and see what the `/` menu
 offers. Then run these, one per conversation:
 1. Pick **consulting** from the list and send it empty. *Expect:* a line saying full mode is on and how to turn it off, then **one** question (mission, reader, deadline). No plan yet, no skill run.
    Answer it with: *"Price a three-month mission for a hospital group. The reader is the partner. Due Friday."* *Expect:* a plan for the whole mission (work-plan) with the full command on each step, and a stop.
-2. `/consulting menu`. *Expect:* a one-screen menu of seven groups.
-3. `/consulting issue-tree`. *Expect:* what the skill does, what it needs, the full command `/consulting-framing:issue-tree`, and a line saying you can type it directly next time.
-4. `/consulting off`, then ask: *"We lose 5% of customers a month, margin is 18 EUR a month, acquisition costs 400 EUR. Worth it?"* *Expect:* quick mode announced, then a short direct answer, no skill, no plan. Then `/consulting`: full mode back.
+2. `/ccs menu`. *Expect:* a one-screen menu of seven groups.
+3. `/ccs issue-tree`. *Expect:* what the skill does, what it needs, the full command `/consulting-framing:issue-tree`, and a line saying you can type it directly next time.
+4. `/ccs off`, then ask: *"We lose 5% of customers a month, margin is 18 EUR a month, acquisition costs 400 EUR. Worth it?"* *Expect:* quick mode announced, then a short direct answer, no skill, no plan. Then `/ccs`: full mode back.
 5. The plain sentence *"consulting menu"*, without any slash. *Expect:* the same menu as in 2.
-*Record:* which worked, and whether the bare `/consulting` shows in the menu. If 1 to 4 only work in the full form
-`/consulting-companion:consulting`, say so: the short name is not accepted in your window, and the pack keeps the full form and the sentence.
+*Record:* which worked, and whether the bare `/ccs` shows in the menu. If 1 to 4 only work in the full form
+`/consulting-companion:ccs`, say so: the short name is not accepted in your window, and the pack keeps the full form and the sentence.
 
 **11. Update.** Ask the maintainer to push a change, use **Check for updates**, start a new conversation
 and check the version number changed.
@@ -161,7 +161,7 @@ Date: ______  Model: ______  Effort/mode: ______  Companion version: ______
 | 9b | Quick and full mode | | |
 | 12 | Drift in a long conversation | | |
 | 13 | Your own case | | |
-| 14 | Short entry /consulting | | |
+| 14 | Short entry /ccs | | |
 | 11 | Update | | |
 
 ## Limits, and how to get past them
