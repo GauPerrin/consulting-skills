@@ -1,6 +1,6 @@
 {
   "name": "consulting-skills",
-  "description": "Consulting skills in six plugins, plus a companion for run reports and independent review.",
+  "description": "60 consulting skills in seven plugins. Install consulting-companion first, then type /ccs: it plans the work, names the skills and checks the answer.",
   "owner": {
     "name": "consulting-skills maintainers"
   },
