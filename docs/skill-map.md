@@ -6,6 +6,13 @@ To force one, type `/plugin-name:skill-name`, for example `/consulting-quant:uni
 To start without remembering any name, type `/ccs` (full mode on, it asks for the mission), `/ccs menu` (the skills), `/ccs issue-tree` (what a skill does and its full command), `/ccs` and your situation (a plan), or `/ccs off` (quick mode).
 To ask for a recommendation, say "which skill should I use for this?" (that is `which-skill`).
 
+## What has been tested
+
+Compared with no skill on one case each ([scores](../cases/05-with-and-without/README.md)):
+`slide-copy-editor`, `decision-memo` and `proposal-writer` helped; `review-answer` (without its
+helper) and `deck-quality-check` (on three short documents) showed no gain. Treat every other skill
+as untested: useful in principle, not proven better than asking Claude directly.
+
 ## By situation
 
 | You are... | Start with | Then |

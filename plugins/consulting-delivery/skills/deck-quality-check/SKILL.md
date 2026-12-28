@@ -32,7 +32,8 @@ Ask at most three blocking questions. Otherwise state the assumed audience and d
 6. **Across documents**, when there is more than one. Build one table: a row per fact that appears in two or more documents, a column per document. Cover prices, dates and deadlines, what is included, how things are counted, limits, refunds, who does what, and defined terms. Quote each version. A conflict on money, rights or obligations is a blocker; a fact that one document should state and does not is a major. Say which version to keep only if the reference is known; otherwise ask the owner.
 7. **Hostile reader.** Write the three questions the most sceptical attendee would ask and say which page answers each, or "none".
 8. **Page hygiene**, last: unreadable labels, unsourced exhibits, undefined acronyms, draft stickers, leftover comments, another client's name or confidential data in text, footers, speaker notes, hidden slides, embedded chart data or file properties (list under Not checked whatever you cannot open). Any such leak is a blocker, however small it looks.
-9. Rank and give the verdict: **Hold** if any blocker; **Send after fixes** if only major; **Send** otherwise.
+9. **Cut before you send.** Report each problem once, in one table. Group findings that one correction fixes. A rounding gap that changes no decision is a minor note, never an error. The reader should be able to fix the document from the first screen.
+10. Rank and give the verdict: **Hold** if any blocker; **Send after fixes** if only major; **Send** otherwise.
 
 Severity: **Blocker** = wrong or unsupported in a way that changes the decision or destroys trust. **Major** = the reader will stumble or challenge. **Minor** = polish.
 
@@ -48,8 +49,9 @@ Title read-through: 1. ... 2. ... [mark gaps and repeats]
 | # | Severity | Page | Problem | Fix |
 |---|----------|------|---------|-----|
 
-Across documents: | Fact | Document A | Document B | Conflict? | [only if several documents]
-Number checks run: [figure, computation, result: ok / mismatch]
+Across documents: | Severity | Fact | Document A | Document B | Fix, with wording to paste | [only if
+several documents; it replaces the lines above for those conflicts, do not list them twice]
+Number checks run: [mismatches with their computation; then one line naming the figures that are ok]
 Likely challenges: [question — answered on page X / not answered]
 Not checked: [what and why]
 ```
@@ -67,7 +69,7 @@ Put every verbatim quote in italics, inside quotation marks. Never italicise a p
 ## Quality checks
 
 - [ ] Every finding has a page number and a fix someone could apply without asking.
-- [ ] Each recomputed figure shows the computation.
+- [ ] Each mismatch shows its computation, and no problem appears in two tables.
 - [ ] Blockers appear first; minor items are capped at 10, the rest summarised by type.
 - [ ] The verdict follows the severity rule above.
 - [ ] "Not checked" lists every figure that could not be traced to a source.
