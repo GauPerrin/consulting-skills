@@ -1,6 +1,6 @@
 """UserPromptSubmit hook for Claude Code: remind Claude of the consulting standing rules each turn.
 
-Reads rules/rules/standing-rules.md in this plugin and returns it as extra context for the turn. It
+Reads rules/standing-rules.md in this plugin and returns it as extra context for the turn. It
 reads one file, sends nothing anywhere, and stays silent if anything is unexpected. Set
 CONSULTING_STANDING_RULES=off to disable it.
 """

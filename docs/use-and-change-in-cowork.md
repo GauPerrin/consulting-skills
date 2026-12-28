@@ -18,8 +18,8 @@ Checked against Anthropic's documentation on 2026-12-21
 Adding the marketplace only adds the catalogue. **Each plugin is installed separately.**
 
 1. In Cowork, open **Customize** in the sidebar, then **Plugins**.
-2. **Add > Add marketplace**, then type `your-account/consulting-skills` (your GitHub account).
-3. If asked, **Connect GitHub**, and **Install the Claude GitHub App** with access to this repository only.
+2. **Add > Add marketplace**, then type `GauPerrin/consulting-skills`, or your own copy.
+3. The repository is public, so it should not ask you to connect GitHub. A private copy does.
 4. Open **Discover**, select a plugin, click **Install** (some screens say **Add**). Install in this order:
 
 | Order | Plugin | For | Needed for tests |
@@ -100,7 +100,7 @@ A skill is one text file, `SKILL.md`. What you edit decides what changes.
 
 1. Edit the file on GitHub, or ask Claude to edit it in a copy of the repository.
 2. Raise `version` in that plugin's `.claude-plugin/plugin.json`.
-3. Commit, push, then in Cowork use **Check for updates**.
+3. Commit, push, add a version tag (`git tag v0.14.0`, then `git push origin v0.14.0`) so that a result can name the version it used, then in Cowork use **Check for updates**.
 
 **The quick way (only for you):** if the plugin's menu offers to edit with Claude, say what to
 change in plain words. Cowork warns before an update overwrites a local edit; copy anything worth

@@ -1,7 +1,7 @@
 ---
 name: deck-quality-check
 description: >-
-  Final review of a whole deck before it goes out, testing storyline logic first, then numbers, then pages, and returning a ranked fix list with a send or hold verdict. Use when asked to "review my deck", "is this ready to send", "sanity check before the steerco", "find the holes" or "QA these slides". Not for rewriting headlines only (use action-titles), body wording (use slide-copy-editor), one page's arrangement (use slide-layout), style alignment only (use visual-consistency) or building the storyline (use recommendation-deck).
+  Final review of a whole deck, or of several documents sent together, before it goes out, testing storyline logic first, then numbers, then pages, and returning a ranked fix list with a send or hold verdict. Use when asked to "review my deck", "is this ready to send", "sanity check before the steerco", "QA these slides" or "do these documents agree". Not for rewriting headlines only (use action-titles), body wording (use slide-copy-editor), one page's arrangement (use slide-layout), style alignment only (use visual-consistency) or building the storyline (use recommendation-deck).
 ---
 
 # Deck quality check
@@ -12,6 +12,7 @@ A good review finds what would embarrass the team in the room: an answer that do
 
 - The deck (all pages, including appendix). If only part is supplied, say which checks could not run.
 - Audience and the decision expected of them.
+- Related documents the same reader will see (offer, contract terms, leaflet, earlier version). Ask which one is the reference.
 - Source files or backup for the numbers, if available.
 
 Ask at most three blocking questions. Otherwise state the assumed audience and decision and proceed.
@@ -28,9 +29,10 @@ Ask at most three blocking questions. Otherwise state the assumed audience and d
    - the same metric across summary, body and appendix;
    - gross versus net, run-rate versus in-year, cumulative versus annual.
 5. **Provenance.** Every figure is **[sourced]** (with the source), **[assumption]** (with the reasoning) or **[unknown]**. A source footnote or stated assumption in the deck counts; literal bracket tags are not required in the deck. A figure on a decision page with neither is a blocker. Never supply a missing number yourself.
-6. **Hostile reader.** Write the three questions the most sceptical attendee would ask and say which page answers each, or "none".
-7. **Page hygiene**, last: unreadable labels, unsourced exhibits, undefined acronyms, draft stickers, leftover comments, another client's name or confidential data in text, footers, speaker notes, hidden slides, embedded chart data or file properties (list under Not checked whatever you cannot open). Any such leak is a blocker, however small it looks.
-8. Rank and give the verdict: **Hold** if any blocker; **Send after fixes** if only major; **Send** otherwise.
+6. **Across documents**, when there is more than one. Build one table: a row per fact that appears in two or more documents, a column per document. Cover prices, dates and deadlines, what is included, how things are counted, limits, refunds, who does what, and defined terms. Quote each version. A conflict on money, rights or obligations is a blocker; a fact that one document should state and does not is a major. Say which version to keep only if the reference is known; otherwise ask the owner.
+7. **Hostile reader.** Write the three questions the most sceptical attendee would ask and say which page answers each, or "none".
+8. **Page hygiene**, last: unreadable labels, unsourced exhibits, undefined acronyms, draft stickers, leftover comments, another client's name or confidential data in text, footers, speaker notes, hidden slides, embedded chart data or file properties (list under Not checked whatever you cannot open). Any such leak is a blocker, however small it looks.
+9. Rank and give the verdict: **Hold** if any blocker; **Send after fixes** if only major; **Send** otherwise.
 
 Severity: **Blocker** = wrong or unsupported in a way that changes the decision or destroys trust. **Major** = the reader will stumble or challenge. **Minor** = polish.
 
@@ -46,6 +48,7 @@ Title read-through: 1. ... 2. ... [mark gaps and repeats]
 | # | Severity | Page | Problem | Fix |
 |---|----------|------|---------|-----|
 
+Across documents: | Fact | Document A | Document B | Conflict? | [only if several documents]
 Number checks run: [figure, computation, result: ok / mismatch]
 Likely challenges: [question — answered on page X / not answered]
 Not checked: [what and why]
@@ -69,6 +72,7 @@ Put every verbatim quote in italics, inside quotation marks. Never italicise a p
 - [ ] The verdict follows the severity rule above.
 - [ ] "Not checked" lists every figure that could not be traced to a source.
 - [ ] No replacement number was invented.
+- [ ] With several documents, every shared fact was compared, and each conflict quotes both sides.
 - [ ] The answer ends with the Run card, outside the deliverable, unless the user asked to skip it.
 
 ## Common failures
@@ -76,5 +80,6 @@ Put every verbatim quote in italics, inside quotation marks. Never italicise a p
 - Starting with fonts and alignment and running out of attention before the logic.
 - Reviewing page by page only, so contradictions between pages 3 and 17 survive.
 - "Numbers look consistent" with no ledger.
+- Checking each document alone, so two correct-looking pages promise the client different things.
 - Vague notes ("tighten the story") that cannot be actioned.
 - Rewriting the deck instead of reviewing it; rewrite only the titles or lines needed to illustrate a fix.

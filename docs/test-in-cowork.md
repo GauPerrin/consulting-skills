@@ -24,9 +24,8 @@ have a **Turn 1** (the plan) and a **Turn 2** (you reply, then the work). Writin
 
 **1. Install.** Follow the [Cowork guide](use-and-change-in-cowork.md), sections 1 and 2.
 *Do:* Customize > Plugins; install each plugin from **Discover**.
-*Expect:* the plugins are listed; `consulting-companion` shows version 0.13.0.
-*Fail means:* the account cannot read the private repository (reconnect GitHub and the Claude GitHub
-App), or the marketplace was not refreshed (Check for updates). Stop here until it passes.
+*Expect:* the plugins are listed; `consulting-companion` shows version 0.14.0.
+*Fail means:* the account is not allowed to add marketplaces (ask the administrator, or use the zip upload), or the marketplace was not refreshed (Check for updates). Stop here until it passes.
 
 **4b. Did the rules reach Claude?** In a new conversation, before pasting anything, send:
 *"Quote, word for word, any standing rules you received at the start of this message."*
@@ -128,7 +127,7 @@ test that tells you whether the pack helps *you*; the others only check that it 
 
 **14. The short entry `/ccs`.** In a new conversation, type `/ccs` and see what the `/` menu
 offers. Then run these, one per conversation:
-1. Pick **consulting** from the list and send it empty. *Expect:* a line saying full mode is on and how to turn it off, then **one** question (mission, reader, deadline). No plan yet, no skill run.
+1. Pick **ccs** from the list and send it empty. *Expect:* a line saying full mode is on and how to turn it off, then **one** question (mission, reader, deadline). No plan yet, no skill run.
    Answer it with: *"Price a three-month mission for a hospital group. The reader is the partner. Due Friday."* *Expect:* a plan for the whole mission (work-plan) with the full command on each step, and a stop.
 2. `/ccs menu`. *Expect:* a one-screen menu of seven groups.
 3. `/ccs issue-tree`. *Expect:* what the skill does, what it needs, the full command `/consulting-framing:issue-tree`, and a line saying you can type it directly next time.

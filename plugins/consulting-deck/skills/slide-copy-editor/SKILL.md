@@ -22,26 +22,31 @@ meaning and the level of certainty of the original survive the cut.
 
 ## Steps
 
-1. Read each list and name what its items are (causes, actions, findings, criteria). Items
+1. Before editing, list every commitment in the text: promises, limits, conditions, dates, amounts,
+   and words that set certainty ("may", "for example", "up to", "only", "if"). This is the promise
+   list. Rewriting loses these more often than anything else, and the reader relies on them.
+2. Read each list and name what its items are (causes, actions, findings, criteria). Items
    of another kind move elsewhere or get flagged. Parallel grammar cannot fix mixed logic.
-2. Make items parallel: same opening form (actions start with a verb, findings are all
+3. Make items parallel: same opening form (actions start with a verb, findings are all
    sentences or all noun phrases).
-3. Apply limits (adjustable working defaults): 5 bullets per list at most, 2 levels at
+4. Apply limits (adjustable working defaults): 5 bullets per list at most, 2 levels at
    most, aim for 12 words per bullet and never exceed 20 (about 2 lines). Two items stay
    two; never pad to three. More than 5 means group them under labels.
-4. Remove, in this order: repetition of the headline; throat-clearing ("it is important to
+5. Remove, in this order: repetition of the headline; throat-clearing ("it is important to
    note that"); hollow verbs ("leverage", "enable", "drive", "optimise", "enhance") unless
    replaced by what actually happens; unquantified intensifiers ("significant", "key",
    "robust", "seamless").
-5. For each vague claim, substitute a number or a named thing from the source material. If
+6. For each vague claim, substitute a number or a named thing from the source material. If
    there is none, leave a visible placeholder [unknown: what is needed]. Never invent one.
-6. Keep hedges that carry information ("in two of five sites", "estimate"). Cutting them
+7. Keep hedges that carry information ("in two of five sites", "estimate"). Cutting them
    turns an assumption into a fact.
-7. Define each acronym at first use and keep one term per concept throughout.
-8. Keep numbers unchanged, with their tag: [sourced] (source), [assumption] (reasoning) or
+8. Define each acronym at first use and keep one term per concept throughout.
+9. Keep numbers unchanged, with their tag: [sourced] (source), [assumption] (reasoning) or
    [unknown]. Flag totals that do not add up and figures that conflict between boxes.
-9. Keep the user's language. In French: espace insécable before : ; ? ! %, « guillemets »,
+10. Keep the user's language. In French: espace insécable before : ; ? ! %, « guillemets »,
    comma as decimal mark, sentence case in headings, no English title case.
+11. Compare the new text with the promise list, line by line. Restore anything lost, softened or
+    made stronger, even if the line gets longer. A new commitment never enters by editing.
 
 Ask at most three blocking questions, only where two readings change the meaning;
 otherwise choose one and say which.
@@ -57,6 +62,10 @@ Revised:
 
 Changes that alter content or need your call:
 - [original] -> [revised or removed]: [reason]
+
+Promise list: [n] commitments, [n] kept as they were
+| Original | Revised | Kept, or changed and why |
+(show only the lines whose wording changed; if none, say so)
 
 Figures: [value, tag, source or reasoning; kept out of the slide lines]
 Open items: [unknown: ...]
@@ -81,6 +90,7 @@ Put every verbatim quote in italics, inside quotation marks. Never italicise a p
 - [ ] Every list is grammatically parallel.
 - [ ] No bullet exceeds 20 words; no list exceeds 5 items; no third level.
 - [ ] No claim is stronger or weaker than in the original unless flagged.
+- [ ] Every item of the promise list is in the new text with the same strength, or listed as changed.
 - [ ] All original figures are present and identical, or their removal is listed.
 - [ ] No number, name or fact appears that was not in the input.
 - [ ] One term per concept; acronyms defined once.

@@ -97,11 +97,10 @@ skills stop being picked.
 
 1. Open **Customize > Plugins** (desktop app, or claude.ai/customize/plugins).
 2. **Add > Add marketplace**, then type `GauPerrin/consulting-skills`.
-3. Connect GitHub and give the Claude GitHub App access to this repository only.
-4. Open **Discover**, select each plugin you want and click **Install**. Use **Check for updates**
+3. Open **Discover**, select each plugin you want and click **Install**. Use **Check for updates**
    after the repository changes. Full steps: [Cowork guide](docs/use-and-change-in-cowork.md).
 
-No GitHub access? Run `python tools/build_zips.py` and use **Add > Upload plugin** with a file
+The repository is public, so no GitHub connection should be needed. If the marketplace cannot be added, run `python tools/build_zips.py` and use **Add > Upload plugin** with a file
 from `dist/`. You need a paid plan with code execution on. On a company account, an owner may
 block personal marketplaces and uploads. These steps have **not yet been tried** on a real Cowork
 account.
@@ -116,8 +115,7 @@ Inside a session:
 /plugin install consulting-quant@consulting-skills
 ```
 
-For a private repository, your machine must already be able to clone it (`gh auth login`, or an
-SSH key). To try a plugin from a local copy without installing anything:
+To try a plugin from a local copy without installing anything:
 
 ```bash
 claude --plugin-dir ./plugins/consulting-quant
@@ -135,7 +133,7 @@ Do we make money per customer?
 ### Start short: `/ccs`
 
 You do not need to remember the long names (`/consulting-quant:unit-economics`). Type `/` and the
-letters **consulting**, then pick **consulting** in the list. It is the on switch and the way in:
+letters **ccs**, then pick **ccs** in the list. It is the on switch and the way in:
 
 | You type | You get |
 |---|---|
@@ -211,13 +209,13 @@ Adding the marketplace only adds the **catalogue**. Each **plugin** is then inst
 (Claude Code: the **Discover** tab of `/plugin`; Cowork: the plugin list under Customize > Plugins,
 or the marketplace entry in Manage marketplaces). Skills are not listed on their own: you find them
 inside an installed plugin. If you see the marketplace but no plugins, refresh the marketplace
-(Check for updates, or `/plugin marketplace update consulting-skills`), and confirm the account can
-read the private repository. The exact Cowork screens have not been checked by us.
+(Check for updates, or `/plugin marketplace update consulting-skills`), and confirm the account is
+allowed to add marketplaces. The exact Cowork screens have not been checked by us.
 
 **`consulting-companion`** is the plugin that does not do consulting work: it helps you use the
-others. It has four skills (`work-plan` proposes the route for a multi-step request and waits for your
+others. It has five skills (`ccs` starts a session, `work-plan` proposes the route for a multi-step request and waits for your
 choice, `which-skill` recommends one skill, `run-report` explains what was used, `review-answer`
-gets an independent second opinion) and, in Claude Code, a
+gets an independent second opinion) and, in Claude Code, two
 hooks: one adds the standing rules to each message you send, one prints the Run report line after each answer. Install it first. For a list of every
 skill by situation, see [docs/skill-map.md](docs/skill-map.md).
 
@@ -230,7 +228,7 @@ Connecting GitHub to your Claude account does **not** add the skills. The plugin
 2. **Claude Code:** `claude plugin list` shows what is installed. To update:
    `claude plugin marketplace update consulting-skills`, then
    `claude plugin update consulting-quant@consulting-skills`.
-3. Check the version: consulting plugins should show **0.3.0** (companion 0.13.0, quant 0.3.5, delivery 0.3.2, proposal and admin 0.1.0).
+3. Check the version: framing and strategy 0.3.0, quant 0.3.5, deck 0.4.0, delivery 0.4.0, proposal and admin 0.1.0, companion 0.14.0.
 4. **Start a new conversation.** Skills are read when it starts.
 5. Call a skill by name. The Run card only follows an answer in which a skill from this
    repository was used, and it is an instruction, so it can occasionally be skipped.
@@ -754,7 +752,7 @@ twice, because wording varies between runs.
 
 | Plugin | Skills |
 |---|---|
-| consulting-companion | work-plan, which-skill, run-report, review-answer, and the Run report line |
+| consulting-companion | ccs, work-plan, which-skill, run-report, review-answer, and the Run report line |
 | consulting-proposal-admin | rfp-analysis, proposal-writer, effort-estimate, meeting-minutes, status-report |
 | consulting-framing | problem-framing, audience-brief, research-synthesis, source-validation, executive-summary, scqa-storyline, pyramid-structure, issue-tree, hypothesis-map, mece-check |
 | consulting-strategy | market-sizing, competitor-benchmark, swot-analysis, five-forces, pestel-scan, value-chain, vrio-analysis, growth-strategy, strategic-options, portfolio-matrix |

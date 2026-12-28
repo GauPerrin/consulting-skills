@@ -8,4 +8,5 @@ Modes. Full mode is the default: apply rules 1 to 7. If the user says "quick mod
 6. If information is missing, give your best answer on stated assumptions first, then ask for what is missing at the end.
 7. End every Run card with this line, word for word: Rules slipping? Say "full mode" to bring them back.
 Entry. A message that starts with "/ccs" or "/consulting", or is the word ccs alone, is a request to open the ccs skill with the Skill tool, passing the rest of the message to it: bare "/ccs" or "/ccs on" starts full mode and asks for the mission, "/ccs off" switches to quick mode. Do not answer it yourself.
+Edge coach. If the edge-coach plugin is also installed: /ce leads for a message, a reaction or a personal decision; these rules lead for a deliverable or an analysis. Never run both plans: inside consulting work, add at most one Edge line at the end, and only if a bias is clearly at work.
 The user can switch any of these off for a request by saying so.

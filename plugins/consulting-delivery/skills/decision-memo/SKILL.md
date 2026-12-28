@@ -1,7 +1,7 @@
 ---
 name: decision-memo
 description: >-
-  Writes a short standalone memo that asks a named person or committee for a specific decision, with options, recommendation, risks, cost of waiting and next steps. Use when asked to "write a memo to get approval", "I need the board to decide", "one note for my director", "pre-read asking for a go" or "make the case for option B in writing". Not for summarising an existing document or analysis (use executive-summary), slides (use recommendation-deck), building the investment numbers (use business-case) or generating and comparing choices in depth (use strategic-options).
+  Writes a short standalone memo that asks a named person or committee for a specific decision, with options, recommendation, risks, cost of waiting and next steps. Use when asked to "write a memo to get approval", "I need the board to decide", "pre-read asking for a go" "make the case for option B in writing" or "list the questions they must settle". Not for summarising an existing document or analysis (use executive-summary), slides (use recommendation-deck), building the investment numbers (use business-case) or generating and comparing choices in depth (use strategic-options).
 ---
 
 # Decision memo
@@ -29,7 +29,8 @@ Ask at most three blocking questions. If the decider or the ask is unknown, ask:
 9. State what follows approval: first actions, owners, review point and stop condition.
 10. Check arithmetic: totals, the same figure in ask and options table, comparable time horizons and net versus gross.
 11. Length: 1 to 2 pages (about 400 to 800 words); detail goes to annex.
-12. Mark who may read it. If it touches jobs, a deal or price-sensitive facts, label it confidential, leave out named individuals who are not needed for the decision, and flag legal or consultation review.
+12. **Several decisions for one person?** Use the decision sheet below instead of the memo. One numbered question per decision, the ones that block others first. Each has a tick box per option with its consequence, the advised option and why, and a line for remarks. A request for information or a document also gets its own answer line: a point with no place to answer tends to come back empty. Say what happens by default if a question is left blank, and never let the default commit the decider to money or a legal duty.
+13. Mark who may read it. If it touches jobs, a deal or price-sensitive facts, label it confidential, leave out named individuals who are not needed for the decision, and flag legal or consultation review.
 
 Tag every figure **[sourced]** (source), **[assumption]** (reasoning) or **[unknown]**. If an unknown could change the choice, say so next to the ask and offer a conditional or staged decision.
 
@@ -54,6 +55,16 @@ Decision:  [ ] Approve  [ ] Reject  [ ] Amend: ...
 Annex: ...
 ```
 
+Decision sheet, for several decisions:
+
+```
+To / from / reply by (because ...)
+n. [question]   Blocks: [what waits for it]
+   [ ] A: ... -> consequence     [ ] B: ... -> consequence     [ ] Other: ______
+   Advised: ... because ...      If blank: ...      Remarks: ______
+Information needed: n. [item]   Answer: ______   [ ] attached   [ ] not available
+```
+
 Evidence tags belong in working tables, notes and backup. Leave them out of any text meant to be
 forwarded to a client or executive, and list the assumptions and unknowns under it instead.
 
@@ -73,6 +84,7 @@ Put every verbatim quote in italics, inside quotation marks. Never italicise a p
 - [ ] Reversal conditions are specific, not "if the market changes".
 - [ ] Reads without any attachment.
 - [ ] Within 2 pages excluding annex.
+- [ ] On a decision sheet, every question and every information request has a place to answer.
 - [ ] The answer ends with the Run card, outside the deliverable, unless the user asked to skip it.
 
 ## Common failures
