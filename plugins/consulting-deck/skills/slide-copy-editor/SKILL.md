@@ -46,7 +46,7 @@ meaning and the level of certainty of the original survive the cut.
 10. Keep the user's language. In French: espace insécable before : ; ? ! %, « guillemets »,
    comma as decimal mark, sentence case in headings, no English title case.
 11. Compare the new text with the promise list, line by line. Restore anything lost, softened or
-    made stronger, even if the line gets longer. A new commitment never enters by editing.
+    made stronger: split the line first, and pass 20 words only if splitting breaks the meaning. A new commitment never enters by editing.
 
 Ask at most three blocking questions, only where two readings change the meaning;
 otherwise choose one and say which.
@@ -88,7 +88,7 @@ Put every verbatim quote in italics, inside quotation marks. Never italicise a p
 
 - [ ] Every list contains one kind of item.
 - [ ] Every list is grammatically parallel.
-- [ ] No bullet exceeds 20 words; no list exceeds 5 items; no third level.
+- [ ] No bullet exceeds 20 words, except to keep a commitment whole; no list exceeds 5 items; no third level.
 - [ ] No claim is stronger or weaker than in the original unless flagged.
 - [ ] Every item of the promise list is in the new text with the same strength, or listed as changed.
 - [ ] All original figures are present and identical, or their removal is listed.

@@ -170,7 +170,7 @@ To check all this in Cowork, follow [docs/test-in-cowork.md](docs/test-in-cowork
 For a mission that needs several skills, start with `work-plan`: *"Use work-plan: we must answer a
 tender and build the first deck."* It replies with a short statement of work (steps, inputs, core
 or optional, where helpers would help) and **stops**. You answer "go", or keep, drop or move steps.
-To make it a habit, put in your standing instructions: *"When a request needs two or more consulting
+To make it a habit, put in your standing instructions: *"When a request needs one or more consulting
 skills, start with work-plan and wait for my reply."* That is guidance Claude usually follows, not a
 switch it cannot ignore.
 
@@ -441,7 +441,7 @@ Claude Code accepts more keys at the top of `SKILL.md`:
 
 **Warning.** Uploading a single skill to claude.ai accepts only `name`, `description`,
 `license`, `compatibility`, `metadata` and `allowed-tools`; any other key makes the upload fail.
-The fifty skills here use only `name` and `description`, so they stay portable. Whether `model`
+The 60 skills here use only `name` and `description`, so they stay portable. Whether `model`
 and `effort` take effect in Cowork through a plugin is **not confirmed**: set them in the menu.
 
 ---
@@ -521,7 +521,7 @@ these skills were found.
 ### Hooks (Claude Code)
 
 Commands that run automatically at set moments, for example to block a tool or add context. They
-apply every time, unlike an instruction. Plugin hooks also load in Cowork. This pack has none.
+apply every time, unlike an instruction. Plugin hooks also load in Cowork. This pack has two, both in `consulting-companion`.
 
 ---
 

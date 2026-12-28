@@ -62,7 +62,7 @@ description: >-
 ```
 
 - `description`: third person, 250 to 600 characters, no `<` or `>`. It is the only thing
-  Claude sees when choosing among 50 skills, so the boundary with neighbours matters most.
+  Claude sees when choosing among 60 skills, so the boundary with neighbours matters most.
 - Body: 50 to 130 lines, imperative, with these sections in this order:
   one short paragraph on what good looks like; `## Inputs`; `## Steps`;
   `## Output format` (a fenced template); `## Quality checks` (checkbox list, each

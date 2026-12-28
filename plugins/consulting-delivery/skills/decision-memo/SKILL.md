@@ -1,7 +1,7 @@
 ---
 name: decision-memo
 description: >-
-  Writes a short standalone memo that asks a named person or committee for a specific decision, with options, recommendation, risks, cost of waiting and next steps. Use when asked to "write a memo to get approval", "I need the board to decide", "pre-read asking for a go" "make the case for option B in writing" or "list the questions they must settle". Not for summarising an existing document or analysis (use executive-summary), slides (use recommendation-deck), building the investment numbers (use business-case) or generating and comparing choices in depth (use strategic-options).
+  Writes a short standalone memo that asks a named person or committee for a specific decision, with options, recommendation, risks, cost of waiting and next steps. Use when asked to "write a memo to get approval", "I need the board to decide", "pre-read asking for a go", "make the case for option B in writing" or "list the questions they must settle". Not for summarising an existing document or analysis (use executive-summary), slides (use recommendation-deck), building the investment numbers (use business-case) or generating and comparing choices in depth (use strategic-options).
 ---
 
 # Decision memo
@@ -58,7 +58,7 @@ Annex: ...
 Decision sheet, for several decisions:
 
 ```
-To / from / reply by (because ...)
+To / from / reply by (because ...) / who may read it
 n. [question]   Blocks: [what waits for it]
    [ ] A: ... -> consequence     [ ] B: ... -> consequence     [ ] Other: ______
    Advised: ... because ...      If blank: ...      Remarks: ______
@@ -77,6 +77,8 @@ Put every verbatim quote in italics, inside quotation marks. Never italicise a p
 
 ## Quality checks
 
+Memo (the decision sheet has its own check, below):
+
 - [ ] The ask appears in the first three lines of the body and is answerable.
 - [ ] "Do nothing" is assessed with its costs.
 - [ ] Each option has a risk, including the recommended one.
@@ -84,7 +86,11 @@ Put every verbatim quote in italics, inside quotation marks. Never italicise a p
 - [ ] Reversal conditions are specific, not "if the market changes".
 - [ ] Reads without any attachment.
 - [ ] Within 2 pages excluding annex.
-- [ ] On a decision sheet, every question and every information request has a place to answer.
+
+Both:
+
+- [ ] On a decision sheet, every question has options with consequences, advice and a default if left
+      blank, and every information request has a place to answer.
 - [ ] The answer ends with the Run card, outside the deliverable, unless the user asked to skip it.
 
 ## Common failures

@@ -64,7 +64,7 @@ Spell every command from this table: a wrong prefix sends the user to a command 
   survey-analysis, interview-synthesis, operating-model, change-plan, raci-builder, decision-memo
 - `consulting-proposal-admin`: rfp-analysis, proposal-writer, effort-estimate, meeting-minutes,
   status-report
-- `consulting-companion`: consulting, which-skill, work-plan, review-answer, run-report
+- `consulting-companion`: ccs, which-skill, work-plan, review-answer, run-report
 
 A command is `/{plugin}:{skill}`, for example `/consulting-framing:issue-tree`.
 

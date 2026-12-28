@@ -76,8 +76,8 @@ Follow [test-in-cowork.md](test-in-cowork.md), about an hour.
 
 | Symptom | What to do |
 |---|---|
-| Marketplace listed but no plugins | Open **Discover**. Then Check for updates. Then check that GitHub access covers this repository. |
-| Cannot add the marketplace | GitHub not connected, the app lacks access, or your organisation blocks it. Try the zip upload. |
+| Marketplace listed but no plugins | Open **Discover**. Then Check for updates. Then remove the marketplace and add it again. |
+| Cannot add the marketplace | Check the spelling `GauPerrin/consulting-skills`. Your organisation may block it. Try the zip upload. |
 | Skill not picked | Call it with `/plugin:skill`. Check the plugin is installed and on. |
 | Rules ignored | Paste the standing instructions (section 3), then start a new conversation. |
 | No Run card | Ask for it. It is an instruction and can be skipped. |
@@ -100,7 +100,7 @@ A skill is one text file, `SKILL.md`. What you edit decides what changes.
 
 1. Edit the file on GitHub, or ask Claude to edit it in a copy of the repository.
 2. Raise `version` in that plugin's `.claude-plugin/plugin.json`.
-3. Commit, push, add a version tag (`git tag v0.14.0`, then `git push origin v0.14.0`) so that a result can name the version it used, then in Cowork use **Check for updates**.
+3. Commit, push, add a tag with the plugin and its version (`git tag consulting-companion-v0.14.0`, then `git push origin consulting-companion-v0.14.0`) so that a result can name the version it used, then in Cowork use **Check for updates**.
 
 **The quick way (only for you):** if the plugin's menu offers to edit with Claude, say what to
 change in plain words. Cowork warns before an update overwrites a local edit; copy anything worth

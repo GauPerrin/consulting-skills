@@ -33,8 +33,9 @@ in another style.
    and say how many you dropped.
 5. Present findings by severity with numbered fixes, and wait for the user's choice.
 6. Apply only the chosen fixes. Fixes bring new defects, so check again before you deliver: a helper
-   that sees the new version, the source and the list of fixes, and answers two questions only: is
-   each fix done, and did a fix break or add anything? Correct what it finds. One recheck is enough,
+   (or yourself, labelled "not independent", if there is none) that sees the new version, the source and the list of fixes, and answers two questions only: is
+   each fix done, and did a fix break or add anything? Correct what the fixes
+   broke; offer anything else as a new numbered fix. One recheck is enough,
    unless it finds a high-severity defect; then do one more, and stop there.
 7. State what changed, what the recheck found, and what is still unverified. If the last corrections
    were not rechecked, say so.

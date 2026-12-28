@@ -9,9 +9,9 @@ To ask for a recommendation, say "which skill should I use for this?" (that is `
 ## What has been tested
 
 Compared with no skill on one case each ([scores](../cases/05-with-and-without/README.md)):
-`slide-copy-editor`, `decision-memo` and `proposal-writer` helped; `review-answer` (without its
-helper) and `deck-quality-check` (on three short documents) showed no gain. Treat every other skill
-as untested: useful in principle, not proven better than asking Claude directly.
+`slide-copy-editor`, `decision-memo` and `proposal-writer` ranked first, the last by a margin
+small enough to be chance; `review-answer` (without its helper) and `deck-quality-check` (on three short documents) showed no gain. `business-case` was compared once
+and gave the same verdict as no skill. Treat every other skill as untested: useful in principle, not proven better than asking Claude directly.
 
 ## By situation
 
@@ -105,7 +105,7 @@ It also adds the Run report line at the end of each turn in Claude Code.
 
 You do not have to run a chain in one go. Do one step per message, read it, correct it, then go on.
 
-## Plan first for bigger work
+## Plan first, then work
 
 For anything that needs several skills, ask for the plan before the work:
 "Use work-plan: I need X for Y by Z." You get a short statement of work: the steps (skills) in
@@ -114,7 +114,7 @@ order, what each needs and produces, which are core and which optional, where a 
 Nothing runs until you answer.
 
 To make this the habit, add one line to your standing instructions (Cowork: Settings, global
-instructions; Claude Code: CLAUDE.md): *"When a request needs two or more consulting skills, start
+instructions; Claude Code: CLAUDE.md): *"When a request needs one or more consulting skills, start
 with work-plan and wait for my reply before doing the work."* Claude then follows it as a rule of
 thumb, not a guarantee.
 
