@@ -8,10 +8,12 @@ To ask for a recommendation, say "which skill should I use for this?" (that is `
 
 ## What has been tested
 
-Compared with no skill on one case each ([scores](../cases/05-with-and-without/README.md)):
-`slide-copy-editor`, `decision-memo` and `proposal-writer` ranked first, the last by a margin
-small enough to be chance; `review-answer` (without its helper) and `deck-quality-check` (on three short documents) showed no gain. `business-case` was compared once
-and gave the same verdict as no skill. Treat every other skill as untested: useful in principle, not proven better than asking Claude directly.
+Compared with no skill on one to three cases each ([scores](../cases/05-with-and-without/README.md)):
+`slide-copy-editor`, `decision-memo` and `proposal-writer` ranked first, the last by a margin small
+enough to be chance. `deck-quality-check` found no more errors than Claude alone. `review-answer`
+showed no gain alone, and caught one real defect in two tries with a separate helper.
+`business-case` was compared once and gave the same verdict as no skill. Treat every other skill as
+untested: useful in principle, not proven better than asking Claude directly.
 
 ## By situation
 

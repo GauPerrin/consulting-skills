@@ -9,7 +9,7 @@ Run on 2026-12-20 in Claude Code, not in Cowork. One run each. Cases 1 and 2 wer
 | 2. Central kitchen | [request](02-investment/request.md) | [result](02-investment/settings/sonnet-default.md) | business-case | The request asks to approve. The answer is no: it pays back, but NPV is about -190k EUR. |
 | 3. Shop manager interviews | [request](03-interviews/request.md) | [result](03-interviews/result.md) | interview-synthesis | Quotes in italics, a confidence kept out of the shared text, a Run card. |
 | 4. Chart gallery | [15 plain questions](04-chart-gallery/README.md) | 15 charts, drawn by a script that applies the chart rules | chart-selection (opened in 12 of 15 reruns) | Each question next to its chart. The skills only recommended the forms. |
-| 5. With and without a skill | invented, not published | [scores](05-with-and-without/README.md) | slide-copy-editor, decision-memo, proposal-writer, review-answer, deck-quality-check | Three skills ranked first (one by a hair), two showed no gain. Run on 2026-12-28, twice each. |
+| 5. With and without a skill | invented, not published | [scores](05-with-and-without/README.md) | slide-copy-editor, decision-memo, proposal-writer, review-answer, deck-quality-check | Three skills ranked first (one by a hair), two showed no gain. Seven cases, run on 2026-12-28 and 29. |
 
 ## Why you still check (case 3)
 

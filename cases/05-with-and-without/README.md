@@ -1,10 +1,10 @@
-# Do the skills help? Five cases, with and without
+# Do the skills help? Seven cases, with and without
 
 Run on 2026-12-28 in Claude Code with Sonnet, on invented cases. Each case was answered four
 times: twice with one skill, twice without any. A separate helper scored the four answers against
 a list of checks written before the runs, without being told which answers used a skill.
 
-## Results
+## First round
 
 | Case | Skill | Checks passed, with (2 runs) | Without (2 runs) | Rank by usefulness, with | Reading |
 |---|---|---|---|---|---|
@@ -18,21 +18,40 @@ After this, `deck-quality-check` was changed to report each problem once. Two ne
 and 12 against 11 and 11 for the same two answers without the skill. They were still about 1,150
 words against 594 and 644, and a new blind reviewer again ranked them 3rd and 4th.
 
+## Second round, 2026-12-29: two harder cases
+
+The cases and checks were written by a helper that had not seen the skills. Same model, same blind
+scoring.
+
+| Case | Skill | With (2 runs) | Without | Rank, with | Reading |
+|---|---|---|---|---|---|
+| 18-page deck, 15 planted errors, 4 traps | `deck-quality-check` | 22 and 22 of 22, about 1,680 words | 22 and 21 of 22, about 990 words | 3rd and 4th of 4 | Every error found either way. The skill only made the review longer |
+| Same deck, after the skill was shortened | `deck-quality-check` | 22 and 22 of 22, about 1,050 words | same two answers | 2nd and 3rd of 4 | Level with no skill |
+| Client letter, 14 planted errors, 3 traps | `review-answer`, no helper available | 18 and 18 of 19 | 19, 19, 19 and 18 of 19 | 4th and 6th of 6 | No gain. All errors were corrected either way |
+
+The three contradicting documents of round one were also run again with the shortened skill: 12 and
+12 of 12 against 11 and 11, about 1,000 words against 620, ranked 3rd and 4th.
+
+`review-answer` with separate helpers: two fresh reviewers each checked one letter that already
+scored 19 of 19. One found a real defect: the letter asked the client to give notice before sharing
+it, where the contract requires written consent. The other found only gaps in the change list.
+Neither raised a false alarm. The step where a helper checks the corrected version was not tested.
+
 ## What it changes
 
 - Use `slide-copy-editor` and `decision-memo` for this kind of work. `proposal-writer` is a reasonable
   default, on weaker evidence.
-- For a few short documents, ask Claude directly. `deck-quality-check` has not been compared on a
-  long deck, which is what it was first written for.
-- `review-answer`: no gain shown without a helper. With a separate helper, which is how it is meant
-  to run, it was not compared.
-- No skill is removed. One case each is too little to retire a skill.
+- For a few short documents, ask Claude directly. On a long deck, `deck-quality-check` is now level
+  with no skill: use it for its fixed format, not to find more errors.
+- `review-answer`: use it with a separate helper, when a promise, a contract term or money is at
+  stake. Without a helper it showed no gain in two cases.
+- No skill is removed, but `deck-quality-check` is the first candidate if it shows no gain in real use.
 - The other skills are **untested** in this sense. Only `business-case` was compared, once, and the
   verdict was the same with and without it ([case 2](../README.md)).
 
 ## Limits
 
-- Five cases and two runs each. A gap of one check can be chance or a strict reading.
+- Seven cases, and two runs with each skill. A gap of one check can be chance or a strict reading.
 - The same author improved four of the skills and wrote the checks. The
   `decision-memo` checks ask for things the skill had just been taught, so its gap is probably
   overstated. The same applies, less strongly, to `slide-copy-editor` and `deck-quality-check`, and
@@ -43,4 +62,4 @@ words against 594 and 644, and a new blind reviewer again ranked them 3rd and 4t
 - The skill was opened on purpose. The test does not show that Claude picks it by itself.
 - The full cases and answers are not published.
 - After these runs, wording that contradicted itself was corrected in the four improved skills. The
-  corrected versions were not run again.
+  corrected versions of `slide-copy-editor` and `decision-memo` were not run again.

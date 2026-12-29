@@ -40,7 +40,9 @@ in another style.
 7. State what changed, what the recheck found, and what is still unverified. If the last corrections
    were not rechecked, say so.
 
-Tell the user that a review costs extra time and usage.
+Tell the user that a review costs extra time and usage. It pays off when a promise, a contract term,
+money or a person's confidence is at stake. For an ordinary check, one careful reading is enough: say
+so rather than start a helper.
 
 ## Output format
 
